@@ -1,0 +1,119 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2socspr3d6l73.js"
+3:I[38423,["$2"],"NutGopYDai"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/_next/static/chunks/1il5pu_w0qbnn.js"
+7:I[22016,["$2","$6"],""]
+8:I[97617,["$2"],"NutGopY"]
+c:I[74471,["$2","$6"],"DaiSuKien"]
+d:I[9616,["$2","$6"],"SiteHeader"]
+24:"ViewportBoundary"
+25:I[97367,["$2"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2lcuay8ggjeo-.css","style"]
+:HL["/anh/logo-cao-thang.webp","image"]
+a:X
+1d:X
+1d:C
+21:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L22","p":"$@23","v":null,"s":"$a"}}]]
+1e:[["children",{"s":"lich-su","h":96,"d":{"r":"$L1f","p":"$@20","v":"$1d","s":"$a"},"c":"$Q21"}]]
+1a:[["children",{"s":"gioi-thieu","h":96,"d":{"r":"$L1b","p":"$@1c","v":"$1d","s":"$a"},"c":"$Q1e"}]]
+b:[["children",{"s":"(cong-khai)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/1il5pu_w0qbnn.js","async":true}]],[["$","$Lc",null,{}],["$","$Ld",null,{}],["$","main",null,{"id":"noi-dung","className":"flex-1","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]]}]}],["$","footer",null,{"className":"mt-auto bg-chinh-dam text-white","children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 grid gap-8 md:grid-cols-3","children":[["$","div",null,{"className":"space-y-3","children":[["$","$L7",null,{"href":"/","className":"flex items-center gap-3 min-w-0","aria-label":"Khoa Cơ khí – về trang chủ","children":[["$","img",null,{"src":"/anh/logo-cao-thang.webp","alt":"","width":32,"height":48,"className":"h-12 w-8 shrink-0"}],["$","span",null,{"className":"leading-tight min-w-0","children":[["$","span",null,{"className":"block truncate text-sm font-medium text-white/85","children":"Cao đẳng Kỹ thuật Cao Thắng"}],["$","span",null,{"className":"block text-xl font-bold text-white","children":"Khoa Cơ khí"}]]}]]}],["$","p",null,{"className":"text-white/80 text-sm leading-relaxed","children":["Khoa lâu đời nhất của ","Trường Cao đẳng Kỹ thuật Cao Thắng"," — cái nôi đào tạo kỹ thuật từ trường Cơ khí Á Châu năm ",1906,"."]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên hệ"}],["$","address",null,{"className":"not-italic text-sm text-white/85 space-y-1.5 leading-relaxed","children":[["$","p",null,{"children":["65 Huỳnh Thúc Kháng, Phường Sài Gòn, TP. Hồ Chí Minh",["$","br",null,{}],"Lầu 1, dãy nhà F"]}],["$","p",null,{"children":["Điện thoại:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"tel:02838212360","children":"028 3821 2360"}]," ","(máy lẻ ","26",")"]}],["$","p",null,{"children":["Email:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"mailto:cokhi@caothang.edu.vn","children":"cokhi@caothang.edu.vn"}]]}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên kết"}],["$","ul",null,{"className":"grid grid-cols-2 gap-y-2 text-sm text-white/85","children":[["$Le","$Lf","$L10","$L11","$L12","$L13","$L14"],"$L15","$L16","$L17"]}]]}]]}],"$L18"]}]]]}],"p":"$@19","v":null,"s":"$a"},"c":"$Q1a"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2lcuay8ggjeo-.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2socspr3d6l73.js","async":true}]],["$","html",null,{"lang":"vi","className":"h-full","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","div",null,{"className":"bg-canh-bao-nhat text-chu border-b border-vien","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-1.5 flex items-center justify-between gap-3 text-[15px] leading-snug","children":[["$","p",null,{"children":[["$","strong",null,{"children":"Bản thử nghiệm"}],["$","span",null,{"className":"hidden sm:inline","children":" — chưa phải trang chính thức của Khoa; một số trang cổng giảng viên, sinh viên còn dữ liệu mẫu (có ghi chú trên trang)."}],["$","span",null,{"className":"sm:hidden","children":" · chưa chính thức"}]]}],["$","$L3",null,{}]]}]}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]]}],["$","$L8",null,{}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1747a6"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lịch sử phát triển · Khoa Cơ khí Cao Thắng"}],["$","meta","1",{"name":"description","content":"Lịch sử hình thành và phát triển Khoa Cơ khí từ trường Cơ khí Á Châu (1906) đến nay."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://ck.caothang.edu.vn/gioi-thieu/lich-su/"}],["$","meta","4",{"property":"og:title","content":"Lịch sử phát triển"}],["$","meta","5",{"property":"og:description","content":"Lịch sử hình thành và phát triển Khoa Cơ khí từ trường Cơ khí Á Châu (1906) đến nay."}],["$","meta","6",{"property":"og:url","content":"https://ck.caothang.edu.vn/gioi-thieu/lich-su/"}],["$","meta","7",{"property":"og:site_name","content":"Khoa Cơ khí Cao Thắng"}],["$","meta","8",{"property":"og:locale","content":"vi_VN"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Lịch sử phát triển"}],["$","meta","12",{"name":"twitter:description","content":"Lịch sử hình thành và phát triển Khoa Cơ khí từ trường Cơ khí Á Châu (1906) đến nay."}],["$","link","13",{"rel":"icon","href":"/icon.png?icon.35-v-pwetpziq.png","sizes":"512x512","type":"image/png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0aoul1p36-z7h.png","sizes":"180x180","type":"image/png"}],["$","$L29","15",{}]]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$a"}},"a":"$@2b","u":"$@2c","b":"MH-4teOXSww78xlBLfDiv"}
+2d:I[79408,["$2","$6"],"DemLuotTruyCap"]
+e:["$","li","/gioi-thieu",{"children":["$","$L7",null,{"href":"/gioi-thieu","className":"hover:underline","children":"Giới thiệu"}]}]
+f:["$","li","/bo-mon",{"children":["$","$L7",null,{"href":"/bo-mon","className":"hover:underline","children":"Bộ môn"}]}]
+10:["$","li","/dao-tao",{"children":["$","$L7",null,{"href":"/dao-tao","className":"hover:underline","children":"Đào tạo"}]}]
+11:["$","li","/khcn",{"children":["$","$L7",null,{"href":"/khcn","className":"hover:underline","children":"Khoa học – công nghệ"}]}]
+12:["$","li","/tin-tuc",{"children":["$","$L7",null,{"href":"/tin-tuc","className":"hover:underline","children":"Tin tức"}]}]
+13:["$","li","/tuyen-dung",{"children":["$","$L7",null,{"href":"/tuyen-dung","className":"hover:underline","children":"Việc làm"}]}]
+14:["$","li","/lien-he",{"children":["$","$L7",null,{"href":"/lien-he","className":"hover:underline","children":"Liên hệ"}]}]
+15:["$","li",null,{"children":["$","$L7",null,{"href":"/phu-huynh","className":"hover:underline","children":"Dành cho phụ huynh"}]}]
+16:["$","li",null,{"children":["$","a",null,{"href":"https://caothang.edu.vn","className":"hover:underline","children":"Trang trường"}]}]
+17:["$","li",null,{"children":["$","a",null,{"href":"https://www.facebook.com/ckcaothang","className":"hover:underline","children":"Facebook khoa"}]}]
+18:["$","div",null,{"className":"border-t border-white/15 text-center text-sm text-white/70 py-4 px-4 space-y-2","children":[["$","$L2d",null,{}],["$","p",null,{"children":["© ","Khoa Cơ khí"," – ","Trường Cao đẳng Kỹ thuật Cao Thắng"]}]]}]
+1b:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+2e:T21fa,<p>Ngành Cơ khí là cái nôi của các ngành đào tạo kỹ thuật từ khi thành lập trường Cơ khí Á Châu năm 1906, do đó Khoa Cơ khí là Khoa lớn và lâu đời nhất cùng với lịch sử hình thành và phát triển của Trường Cao đẳng kỹ thuật Cao Thắng.</p>
+<p>Với bề dày lịch sử và truyền thống đào tạo giữ vững chất lượng từ trước ngày thống nhất đất nước 30/4/1975, ngành Cơ khí trường Cao đẳng Kỹ thuật Cao Thắng luôn được sự tín nhiệm rất cao của xã hội. Ngày nay, học sinh-sinh viên sau khi tốt nghiệp ra trường làm việc đều nhận được sự hài lòng của các doanh nghiệp về kiến thức-kỹ năng, tác phong công nghiệp và đạo đức nghề nghiệp. Khoa Cơ khí là một trong những đơn vị đào tạo Trung cấp chuyên nghiệp đầu tiên trong trường từ 1975 nên đã tích lũy kinh nghiệm về đào tạo rất căn cơ, bài bản, tạo cho người học năng lực tư duy và kỹ năng thực hành.</p>
+<p>Năm 1975, trường chia thành 2 Khối quản lý hoạt động đào tạo: Khối Lý thuyết và Khối Thực hành. Về lý thuyết có Ban Kỹ thuật cơ sở, Ban Kỹ thuật chuyên môn; về thực hành có các Ban Xưởng (Dạy nghề):</p>
+<ul>
+<li>Ban Kỹ thuật chuyên môn (tiền thân của khoa Cơ khí ngày nay):</li>
+</ul>
+<p>1975 Trưởng Ban là thầy Nguyễn Minh Ngọc.</p>
+<p>1978 Trưởng Ban là cô Trương Thị Xuân Lý, Phó Ban là thầy Nguyễn Minh Ngọc.</p>
+<p>1981 Trưởng Ban là thầy Đào Khánh Dư, Phó Ban là thầy Lê Xuân Lâm.</p>
+<p>1986 Trưởng Ban là thầy Lê Xuân Lâm (thầy Đào Khánh Dư chuyển về làm Trưởng Phòng Đào Tạo).</p>
+<p>Về thực hành có các Trưởng Ban dạy nghề như Ban Nguội, Ban Kỹ nghệ sắt, Ban Đúc, Ban Mộc mẫu, Ban Ô tô, Tổ Cơ điện, Ban Điện tử, Ban máy dụng cụ.</p>
+<ul>
+<li>Ban máy dụng cụ (tiền thân của khoa Cơ khí ngày nay)</li>
+</ul>
+<p>1975 Trưởng Ban là thầy Nguyễn Hồng Thảng.</p>
+<p>1981 Phó Ban phụ trách chung là thầy Nguyễn Phúc Vinh, Phó Ban là thầy Trần Tấn Dũng.</p>
+<p>1983 Trưởng Ban là thầy Trần Tấn Dũng.</p>
+<p>Năm 1987 cùng với sự phát triển và lớn mạnh, nhà trường đã điều chỉnh tổ chức thành lập các Ban trực thuộc Giám Hiệu. Ban Cơ khí được hình thành từ việc sát nhập Ban Kỹ thuật chuyên môn và Ban Máy dụng cụ; Trưởng Ban là thầy Trần Tấn Dũng, Phó Ban là thầy Lê Xuân Lâm.</p>
+<p>Năm 1989 thầy Lê Xuân Lâm chuyển về làm Phó Phòng Đào Tạo, thầy Võ Sĩ Hùng được bổ nhiệm Phó ban Cơ Khí.</p>
+<p>Năm 1999 sau khi Bộ Giáo dục và Đào tạo ban hành điều lệ Trường Trung cấp chuyên nghiệp thì Ban Cơ khí đổi tên thành Khoa Chế tạo cơ khí; Trưởng Khoa là thầy Võ Sĩ Hùng, Phó Khoa là thầy Nguyễn Phùng Tấn (thầy Trần Tấn Dũng chuyển về làm Phó Phòng Đào tạo).</p>
+<p>Năm 2004 trường Kỹ thuật Cao Thắng trở thành trường Cao đẳng kỹ thuật Cao Thắng nhà trường cơ cấu lại bộ máy, các Khoa trực thuộc Hiệu Trưởng và thành lập Khoa Cơ khí với việc sát nhập Khoa Chế tạo cơ khí và Khoa Sửa chữa cơ khí; Trưởng Khoa là thầy Võ Sĩ Hùng, 2 Phó Khoa là thầy Nguyễn Phùng Tấn và thầy Lưu Chí Đức.</p>
+<p>Năm 2011 nhà trường sát nhập Bộ môn Mộc đúc – Kỹ nghệ sắt vào Khoa Cơ khí.</p>
+<p>Năm 2013 Phó Khoa phụ trách chung là thầy Nguyễn Phùng Tấn, 2 Phó Khoa là thầy Lưu Chí Đức và thầy Nguyễn Quốc Văn.</p>
+<p>Năm 2016 Trưởng Khoa là thầy Nguyễn Phùng Tấn, 2 Phó Khoa là thầy Lưu Chí Đức và thầy Nguyễn Quốc Văn.</p>
+<p>Năm 2017 bổ sung thêm 2 Phó Khoa là thầy Nguyễn Văn Vũ và thầy Võ Tùng Linh.</p>
+<p>Năm 2018 thầy Nguyễn Phùng Tấn được chuyển về làm trưởng phòng KHCN&amp;HTQT và thầy Nguyễn Quốc Văn là Phó khoa phụ trách Khoa.</p>
+<p>Năm 2019 Trưởng Khoa là thầy Nguyễn Quốc Văn</p>
+<p>Từ 2011 hàng năm cán bộ, giảng viên Khoa Cơ Khí đã tham gia dự án HEEAP tại đại học ASU, Mỹ nhằm bồi dưỡng về năng lực và phương pháp giảng dạy cho giảng viên ngành kỹ thuật, tính đến cuối năm 2017 Khoa Cơ khí đã có 22 giảng viên tham dự. Năm 2013 tham gia dự án VULII Khoa Cơ khí dựa vào tầm nhìn, sứ mệnh của nhà trường để xây dựng kế hoạch chiến lược (2013 – 2018) và tiếp tục triển khai kế hoạch chiến lược 5 năm tiếp theo (2018 – 2023).</p>
+<p>Năm 2014 Khoa Cơ khí đã triển khai tiếp cận CDIO cho các bậc đào tạo chuyên ngành phụ trách quản lý.</p>
+<p>Năm 2016 khoa Cơ khí theo đuổi mục tiêu đạt chuẩn ABET về Chương trình đào tạo bậc Cao đẳng Công nghệ kỹ thuật Cơ khí. Tháng 10/2017 đoàn kiểm định ABET đã đến kiểm định chính thức 2 ngành Cao đẳng Công nghệ kỹ thuật Cơ khí và Cao đẳng Công nghệ kỹ thuật Điện-Điện tử và đoàn kiểm định đã đánh giá rất cao về chất lượng 2 ngành kiểm định, kết quả chính thức sẽ được công bố vào tháng 8/2018. Vào tháng 8/2018 Khoa Cơ Khí chính thức đạt chuẩn ABET với thời hạn cao nhất của tổ chức ABET là 6 năm.</p>
+<p>Về nhân sự, hiện tại Khoa Cơ khí là Khoa lớn mạnh của trường với 57 giảng viên (02 tiến sĩ, 03 nghiên cứu sinh, 42 thạc sỹ, 07 kỹ sư, 03 cử nhân). Khoa Cơ khí phụ trách đào tạo các ngành nghề cụ thể như sau:</p>
+<p><strong>- Cao đẳng các ngành đào tạo 2 ngành:</strong></p>
+<p>Cao đẳng Công nghệ kỹ thuật Cơ khí.</p>
+<p>Cao đẳng Công nghệ kỹ thuật Cơ điện tử.</p>
+<p>Ngoài ra, Khoa còn có chương trình liên kết với Công ty thang máy Schindler Việt Nam đào tạo mỗi năm 20 sinh viên ngành Cao đẳng Công nghệ kỹ thuật Cơ điện tử (học bổng toàn phần tuyển từ 2 ngành Cơ khí và Cơ điện tử), kế hoạch đào tạo này được thực hiện từ khóa 2013 đến khóa 2017.</p>
+<p><strong>- Cao đẳng các nghề đào tạo 3 nghề:</strong></p>
+<p>Cao đẳng nghề Cắt gọt kim loại.</p>
+<p>Cao đẳng nghề nguội sửa chữa máy công cụ.</p>
+<p>Cao đẳng nghề Hàn.</p>
+<p><strong>- Trung cấp chuyên nghiệp đào tạo 2 ngành:</strong></p>
+<p>Trung cấp Chế tạo cơ khí.</p>
+<p>Trung cấp bảo trì thiết bị cơ khí và sửa chữa</p>
+<ul>
+<li>Từ năm 2018 chương trình đào tạo tại Khoa chỉ có cao đẳng.</li>
+</ul>
+<p>Để cam kết về mục tiêu đào tạo, chuẩn đầu ra Khoa đã nâng cấp và đầu tư trang bị các xưởng, phòng thực tập hiện đại như:</p>
+<ul>
+<li><p>Hệ thống phòng học thực tập CNC với 18 máy tiện - phay CNC của Áo và 40 máy tính; máy cắt dây CNC, máy bắn điện cực NC, 3 máy phay 4 trục FB450.</p>
+</li>
+<li><p>Hệ thống xưởng thực hành cắt gọt kim loại với hơn 50 máy vạn năng tiện – phay – bào - mài và 24 máy tiện - phay hiện thị số EMCO (Áo).</p>
+</li>
+<li><p>Hệ thống phòng thực tập khí nén – thủy lực, vi điều khiển, PLC, Robotino, Cơ điện tử, …</p>
+</li>
+<li><p>Hệ thống xưởng thực tập nguội, nguội sửa chữa.</p>
+</li>
+<li><p>Xưởng thực tập Hàn.</p>
+</li>
+<li><p>Phòng thực tập Đo lường kỹ thuật, đo độ cứng bề mặt, đo độ nhám bề mặt.</p>
+</li>
+<li><p>Phòng thí nghiệm vật liệu kéo nén.</p>
+</li>
+<li><p>Phòng thí nghiệm mở cho học sinh-sinh viên nghiên cứu và làm Đồ án Tốt nghiệp, …</p>
+</li>
+</ul>
+<p>Ngoài ra, để phục vụ nhu cầu về nguồn nhân lực cho xã hội và học tập nâng cao của học sinh-sinh viên trường, Khoa mở đào tạo các lớp ngắn hạn về Tiện, Phay, CAD/CAM/CNC, ứng dụng thiết kế cơ khí bằng phần mềm 3D, Hàn 3G, 6G, Công nghệ khí nén-thủy lực, PLC, … cũng như đào tạo và tổ chức thi nâng bậc thợ theo yêu cầu của các doanh nghiệp.</p>
+22:["$","$1","c",{"children":[[["$","section",null,{"className":"nen-ban-ve text-white","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 md:py-14","children":[["$","nav",null,{"aria-label":"Đường dẫn","className":"text-sm text-white/80 mb-3","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5","children":[["$","li","/gioi-thieu",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/gioi-thieu","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Giới thiệu"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}]]}]}],["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide text-orange-200 mb-2","children":"Giới thiệu"}],["$","h1",null,{"className":"text-3xl md:text-4xl font-bold leading-tight max-w-3xl","children":"Lịch sử hình thành & phát triển Khoa Cơ khí"}],"$undefined"]}]}],["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-8 md:py-12 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-10","children":[["$","nav",null,{"aria-label":"Mục giới thiệu","className":"lg:sticky lg:top-24 self-start min-w-0","children":["$","ul",null,{"className":"flex lg:flex-col gap-2 overflow-x-auto -mx-4 px-4 lg:mx-0 lg:px-0 pb-1","children":[["$","li","/gioi-thieu",{"className":"shrink-0","children":["$","$L7",null,{"href":"/gioi-thieu","className":"block rounded-lg px-4 py-2.5 text-[15px] font-medium border bg-be-mat border-vien hover:border-chinh","children":"Tổng quan về khoa"}]}],["$","li","/gioi-thieu/lich-su",{"className":"shrink-0","children":["$","$L7",null,{"href":"/gioi-thieu/lich-su","aria-current":"page","className":"block rounded-lg px-4 py-2.5 text-[15px] font-medium border bg-chinh text-white border-chinh","children":"Lịch sử phát triển"}]}],["$","li","/gioi-thieu/co-cau-to-chuc",{"className":"shrink-0","children":["$","$L7",null,{"href":"/gioi-thieu/co-cau-to-chuc","className":"block rounded-lg px-4 py-2.5 text-[15px] font-medium border bg-be-mat border-vien hover:border-chinh","children":"Cơ cấu tổ chức"}]}],["$","li","/gioi-thieu/co-so-vat-chat",{"className":"shrink-0","children":["$","$L7",null,{"href":"/gioi-thieu/co-so-vat-chat","className":"block rounded-lg px-4 py-2.5 text-[15px] font-medium border bg-be-mat border-vien hover:border-chinh","children":"Cơ sở vật chất"}]}],["$","li","/gioi-thieu/giao-trinh",{"className":"shrink-0","children":["$","$L7",null,{"href":"/gioi-thieu/giao-trinh","className":"block rounded-lg px-4 py-2.5 text-[15px] font-medium border bg-be-mat border-vien hover:border-chinh","children":"Giáo trình"}]}],["$","li","/gioi-thieu/abet",{"className":"shrink-0","children":["$","$L7",null,{"href":"/gioi-thieu/abet","className":"block rounded-lg px-4 py-2.5 text-[15px] font-medium border bg-be-mat border-vien hover:border-chinh","children":"Kiểm định ABET"}]}]]}]}],["$","div",null,{"className":"min-w-0 max-w-3xl","children":["$","div",null,{"className":"noi-dung ","dangerouslySetInnerHTML":{"__html":"$2e"}}]}]]}]],null,"$L2f"]}]
+30:I[97367,["$2"],"OutletBoundary"]
+a:300
+2f:["$","$L30",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
+2c:true
+a:C
+31:null
+2b:0
+20:"$undefined"
+1c:"$undefined"
+19:"$undefined"
+9:"$undefined"
+2a:"$undefined"
+23:"$undefined"

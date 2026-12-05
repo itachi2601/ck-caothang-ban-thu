@@ -1,0 +1,141 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2socspr3d6l73.js"
+3:I[38423,["$2"],"NutGopYDai"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/_next/static/chunks/1il5pu_w0qbnn.js"
+7:I[22016,["$2","$6"],""]
+8:I[97617,["$2"],"NutGopY"]
+c:I[74471,["$2","$6"],"DaiSuKien"]
+d:I[9616,["$2","$6"],"SiteHeader"]
+2a:"ViewportBoundary"
+2b:I[97367,["$2"],"$2a"]
+2c:"MetadataBoundary"
+2d:I[97367,["$2"],"$2c"]
+2e:"$Sreact.suspense"
+2f:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2lcuay8ggjeo-.css","style"]
+:HL["/anh/logo-cao-thang.webp","image"]
+a:X
+1d:X
+1d:C
+27:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L28","p":"$@29","v":null,"s":"$a"}}]]
+24:[["children",{"s":{"n":"bai","t":"d","k":"b06","s":[]},"h":96,"d":{"r":"$L25","p":"$@26","v":"$1d","s":"$a"},"c":"$Q27"}]]
+21:[["children",{"s":{"n":"hk","t":"d","k":"hk1","s":[]},"h":96,"d":{"r":"$L22","p":"$@23","v":"$1d","s":"$a"},"c":"$Q24"}]]
+1e:[["children",{"s":"shcn-bai","h":96,"d":{"r":"$L1f","p":"$@20","v":"$1d","s":"$a"},"c":"$Q21"}]]
+1a:[["children",{"s":"e-learning","h":96,"d":{"r":"$L1b","p":"$@1c","v":"$1d","s":"$a"},"c":"$Q1e"}]]
+b:[["children",{"s":"(cong-khai)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/1il5pu_w0qbnn.js","async":true}]],[["$","$Lc",null,{}],["$","$Ld",null,{}],["$","main",null,{"id":"noi-dung","className":"flex-1","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]]}]}],["$","footer",null,{"className":"mt-auto bg-chinh-dam text-white","children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 grid gap-8 md:grid-cols-3","children":[["$","div",null,{"className":"space-y-3","children":[["$","$L7",null,{"href":"/","className":"flex items-center gap-3 min-w-0","aria-label":"Khoa Cơ khí – về trang chủ","children":[["$","img",null,{"src":"/anh/logo-cao-thang.webp","alt":"","width":32,"height":48,"className":"h-12 w-8 shrink-0"}],["$","span",null,{"className":"leading-tight min-w-0","children":[["$","span",null,{"className":"block truncate text-sm font-medium text-white/85","children":"Cao đẳng Kỹ thuật Cao Thắng"}],["$","span",null,{"className":"block text-xl font-bold text-white","children":"Khoa Cơ khí"}]]}]]}],["$","p",null,{"className":"text-white/80 text-sm leading-relaxed","children":["Khoa lâu đời nhất của ","Trường Cao đẳng Kỹ thuật Cao Thắng"," — cái nôi đào tạo kỹ thuật từ trường Cơ khí Á Châu năm ",1906,"."]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên hệ"}],["$","address",null,{"className":"not-italic text-sm text-white/85 space-y-1.5 leading-relaxed","children":[["$","p",null,{"children":["65 Huỳnh Thúc Kháng, Phường Sài Gòn, TP. Hồ Chí Minh",["$","br",null,{}],"Lầu 1, dãy nhà F"]}],["$","p",null,{"children":["Điện thoại:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"tel:02838212360","children":"028 3821 2360"}]," ","(máy lẻ ","26",")"]}],["$","p",null,{"children":["Email:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"mailto:cokhi@caothang.edu.vn","children":"cokhi@caothang.edu.vn"}]]}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên kết"}],["$","ul",null,{"className":"grid grid-cols-2 gap-y-2 text-sm text-white/85","children":[["$Le","$Lf","$L10","$L11","$L12","$L13","$L14"],"$L15","$L16","$L17"]}]]}]]}],"$L18"]}]]]}],"p":"$@19","v":null,"s":"$a"},"c":"$Q1a"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2lcuay8ggjeo-.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2socspr3d6l73.js","async":true}]],["$","html",null,{"lang":"vi","className":"h-full","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","div",null,{"className":"bg-canh-bao-nhat text-chu border-b border-vien","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-1.5 flex items-center justify-between gap-3 text-[15px] leading-snug","children":[["$","p",null,{"children":[["$","strong",null,{"children":"Bản thử nghiệm"}],["$","span",null,{"className":"hidden sm:inline","children":" — chưa phải trang chính thức của Khoa; một số trang cổng giảng viên, sinh viên còn dữ liệu mẫu (có ghi chú trên trang)."}],["$","span",null,{"className":"sm:hidden","children":" · chưa chính thức"}]]}],["$","$L3",null,{}]]}]}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]]}],["$","$L8",null,{}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1747a6"}]]}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ăn đủ chất với 50.000đ/ngày — Sinh hoạt chủ nhiệm · Khoa Cơ khí Cao Thắng"}],["$","meta","1",{"name":"description","content":"Sau bài này bạn sẽ tự lên được thực đơn một ngày đủ rau, đạm, tinh bột trong khoảng 50.000đ và nấu được 2 món đơn giản."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b06/"}],["$","meta","4",{"property":"og:title","content":"Ăn đủ chất với 50.000đ/ngày — Sinh hoạt chủ nhiệm"}],["$","meta","5",{"property":"og:description","content":"Sau bài này bạn sẽ tự lên được thực đơn một ngày đủ rau, đạm, tinh bột trong khoảng 50.000đ và nấu được 2 món đơn giản."}],["$","meta","6",{"property":"og:url","content":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b06/"}],["$","meta","7",{"property":"og:site_name","content":"Khoa Cơ khí Cao Thắng"}],["$","meta","8",{"property":"og:locale","content":"vi_VN"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Ăn đủ chất với 50.000đ/ngày — Sinh hoạt chủ nhiệm"}],["$","meta","12",{"name":"twitter:description","content":"Sau bài này bạn sẽ tự lên được thực đơn một ngày đủ rau, đạm, tinh bột trong khoảng 50.000đ và nấu được 2 món đơn giản."}],["$","link","13",{"rel":"icon","href":"/icon.png?icon.35-v-pwetpziq.png","sizes":"512x512","type":"image/png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0aoul1p36-z7h.png","sizes":"180x180","type":"image/png"}],["$","$L2f","15",{}]]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$a"}},"a":"$@31","u":"$@32","b":"MH-4teOXSww78xlBLfDiv"}
+33:I[79408,["$2","$6"],"DemLuotTruyCap"]
+e:["$","li","/gioi-thieu",{"children":["$","$L7",null,{"href":"/gioi-thieu","className":"hover:underline","children":"Giới thiệu"}]}]
+f:["$","li","/bo-mon",{"children":["$","$L7",null,{"href":"/bo-mon","className":"hover:underline","children":"Bộ môn"}]}]
+10:["$","li","/dao-tao",{"children":["$","$L7",null,{"href":"/dao-tao","className":"hover:underline","children":"Đào tạo"}]}]
+11:["$","li","/khcn",{"children":["$","$L7",null,{"href":"/khcn","className":"hover:underline","children":"Khoa học – công nghệ"}]}]
+12:["$","li","/tin-tuc",{"children":["$","$L7",null,{"href":"/tin-tuc","className":"hover:underline","children":"Tin tức"}]}]
+13:["$","li","/tuyen-dung",{"children":["$","$L7",null,{"href":"/tuyen-dung","className":"hover:underline","children":"Việc làm"}]}]
+14:["$","li","/lien-he",{"children":["$","$L7",null,{"href":"/lien-he","className":"hover:underline","children":"Liên hệ"}]}]
+15:["$","li",null,{"children":["$","$L7",null,{"href":"/phu-huynh","className":"hover:underline","children":"Dành cho phụ huynh"}]}]
+16:["$","li",null,{"children":["$","a",null,{"href":"https://caothang.edu.vn","className":"hover:underline","children":"Trang trường"}]}]
+17:["$","li",null,{"children":["$","a",null,{"href":"https://www.facebook.com/ckcaothang","className":"hover:underline","children":"Facebook khoa"}]}]
+18:["$","div",null,{"className":"border-t border-white/15 text-center text-sm text-white/70 py-4 px-4 space-y-2","children":[["$","$L33",null,{}],["$","p",null,{"children":["© ","Khoa Cơ khí"," – ","Trường Cao đẳng Kỹ thuật Cao Thắng"]}]]}]
+1b:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+22:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+34:T1493,<h2>Chuyện của Khoa</h2>
+<p>Khoa ở trọ Gò Vấp, tiền ăn mỗi tuần 350 nghìn. Sáng bánh mì, trưa cơm phần ở căng tin, tối mì gói
+cho rẻ, thêm ly trà sữa &quot;thưởng&quot; cho mình. Sau một tháng, Khoa hay buồn ngủ trên lớp, chiều thực hành
+ở xưởng thấy mệt, môi hay nứt. Tiền thì vẫn hết sớm vì mấy ly trà sữa.</p>
+<p>Ăn rẻ không sai. Ăn rẻ mà <strong>thiếu rau, thiếu đạm</strong> mới là vấn đề.</p>
+<h2>Chuyện có thật</h2>
+<p>Đăng, quê Tiền Giang, thuê trọ ở TP.HCM với bạn đồng hương, tiền phòng 1,9 triệu. Mới tự nấu được mấy hôm, cơm đã bị sống vì không biết canh lửa. Món nào cũng phải gọi về hỏi mẹ nêm thế nào.</p>
+<p>Hậu, sinh viên Khoa học Tự nhiên, nêm đi nêm lại bảy tám lần mới vừa — mẹ chỉ cần một hai lần. Đi chợ không biết mua bao nhiêu cho đủ, lại gọi mẹ. Một bạn khác không biết chọn đồ tươi, không dám trả giá, tính ăn mì gói cho xong.</p>
+<p>Tối nào Hậu và bạn cùng phòng cũng phải hỏi nhau &quot;mai nấu món gì&quot; — chuyện nhỏ mà ngày nào cũng phải nghĩ, khi không còn mẹ lo cho.</p>
+<p><em>Kể lại tóm tắt theo Thanh Niên, 08/9/2023 — <a href="https://thanhnien.vn/tan-sinh-vien-song-xa-nha-cai-gi-cung-goi-dien-hoi-me-185230908105540755.htm" target="_blank" rel="noopener">đọc bài gốc</a>.</em></p>
+<p><strong>Bạn nghĩ sao:</strong> Đăng, Hậu và bạn kia lúng túng ở ba chỗ khác nhau. Chỗ nào bạn cũng đang gặp, và bạn sẽ hỏi ai hay học từ đâu?</p>
+<h2>3 điều cần nhớ</h2>
+<ol>
+<li><strong>Nhìn đĩa ăn: nửa rau, một phần tư đạm, một phần tư tinh bột.</strong> Đạm là thịt, cá, trứng, đậu hũ.
+Tinh bột là cơm, bún, bánh mì. Bữa nào không thấy màu xanh là bữa đó thiếu.</li>
+<li><strong>Trứng và đậu hũ là bạn thân của sinh viên.</strong> Một quả trứng hay một miếng đậu hũ chỉ vài nghìn
+đồng mà đủ đạm cho nửa bữa. Tự nấu bữa tối rẻ hơn ăn quán gần một nửa.</li>
+<li><strong>An toàn trước, ngon sau.</strong> Rửa tay trước khi nấu, thớt đồ sống để riêng, thức ăn thừa cho vào tủ
+lạnh sớm, không ăn đồ để ngoài qua đêm hay có mùi lạ.</li>
+</ol>
+<h2>Làm ngay: đưa thực đơn 1 ngày về khoảng 50.000đ</h2>
+<p>Giá ví dụ, khoảng mức TP.HCM 2026:</p>
+<div class="bang-cuon"><table>
+<thead>
+<tr>
+<th>Bữa</th>
+<th>Món</th>
+<th>Khoảng</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sáng</td>
+<td>Bánh mì trứng + 1 hộp sữa</td>
+<td>25.000</td>
+</tr>
+<tr>
+<td>Trưa</td>
+<td>Cơm phần căng tin (có rau)</td>
+<td>30.000</td>
+</tr>
+<tr>
+<td>Tối (tự nấu)</td>
+<td>Cơm + trứng chiên cà chua + rau muống luộc</td>
+<td>15.000</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Tổng</strong></td>
+<td><strong>khoảng 70.000</strong></td>
+</tr>
+</tbody></table></div>
+<p>Vẫn vượt 50.000? Cách hạ: sáng tự luộc trứng + chuối (khoảng 10.000); trưa mang cơm và đồ ăn nấu
+thêm từ tối hôm trước (khoảng 10.000). Ngày như vậy chỉ khoảng 35.000–45.000.</p>
+<p><strong>3 món dễ nấu, chỉ cần nồi cơm điện và một chảo:</strong></p>
+<ul>
+<li><em>Trứng chiên cà chua:</em> phi hành, cho cà chua bổ múi, đổ trứng đánh với chút nước mắm.</li>
+<li><em>Đậu hũ sốt cà:</em> chiên đậu, xào cà chua thành sốt, cho đậu vào rim 5 phút.</li>
+<li><em>Canh rau + trứng:</em> nấu sôi nước, cho rau (cải, mồng tơi, bí), đập trứng khuấy đều, nêm muối.</li>
+</ul>
+<h2>Việc tuần này</h2>
+<p>Tự nấu <strong>ít nhất 2 bữa</strong> trong tuần. Chụp ảnh đĩa ăn, tự kiểm có đủ rau – đạm – tinh bột không.</p>
+<blockquote>
+<p>Nếu chiều về tới phòng trước 19h, thì tôi nấu cơm và một món trứng hoặc đậu hũ thay vì mua mì gói.</p>
+</blockquote>
+<h2>Tự kiểm tra</h2>
+<ol>
+<li>Bữa tối: mì gói + xúc xích. Thiếu gì?</li>
+<li>Còn 30.000đ cho cả ngày mai. Bạn mua gì?</li>
+<li>Cơm và đồ ăn nấu dư tối qua, để ngoài bàn qua đêm, sáng ăn được không?</li>
+</ol>
+<details><summary>Đáp án</summary><ol>
+<li>Thiếu rau; đạm ít và nhiều muối. Thêm rau luộc hoặc một quả trứng.</li>
+<li>Ví dụ: 2–3 quả trứng, một bó rau, một miếng đậu hũ — nấu với gạo có sẵn được 2 bữa.</li>
+<li>Không nên, nhất là thời tiết nóng. Lần sau cho vào tủ lạnh sau khi nguội, hâm nóng kĩ trước khi ăn.</li>
+</ol>
+</details><h2>Cần giúp?</h2>
+<p>Đau bụng, tiêu chảy nhiều lần, nôn sau khi ăn: đến phòng Y tế trường hoặc cơ sở khám gần nhất (bài 13).
+Thường xuyên không đủ tiền ăn: nhắn riêng GVCN để được hướng dẫn các hỗ trợ của trường.</p>
+<h2>Đọc thêm</h2>
+<p>Bài 3 (Tiền tháng đầu) để biết tiền ăn mỗi tuần của bạn là bao nhiêu.</p>
+28:["$","$1","c",{"children":[["$","$2e",null,{"fallback":["$","p",null,{"className":"mx-auto max-w-6xl px-4 py-10 text-[15px] text-chu-phu","children":"Đang tải…"}],"children":["$","div",null,{"className":"flex-1","children":[["$","section",null,{"className":"nen-ban-ve text-white","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 md:py-14","children":[["$","nav",null,{"aria-label":"Đường dẫn","className":"text-sm text-white/80 mb-3","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5","children":[["$","li","/",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Trang chủ"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"E-learning"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning/shcn",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning/shcn","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Sinh hoạt chủ nhiệm"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}]]}]}],["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide text-orange-200 mb-2","children":"Sinh hoạt chủ nhiệm · HK1 · Bài 6"}],["$","h1",null,{"className":"text-3xl md:text-4xl font-bold leading-tight max-w-3xl","children":"Ăn đủ chất với 50.000đ/ngày"}],["$","p",null,{"className":"mt-3 text-white/85 text-lg max-w-2xl leading-relaxed","children":"Sau bài này bạn sẽ tự lên được thực đơn một ngày đủ rau, đạm, tinh bột trong khoảng 50.000đ và nấu được 2 món đơn giản."}]]}]}],["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-8 md:py-10","children":[["$","p",null,{"className":"mb-6 text-[15px] text-chu-phu","children":["Chủ đề 2: Kỹ năng sống",[" · Trọng tâm: ","Ăn uống tự lập"]]}],["$","article",null,{"className":"noi-dung","dangerouslySetInnerHTML":{"__html":"$34"}}],"$L35"]}]]}]}],null,"$L36"]}]
+37:I[97367,["$2"],"OutletBoundary"]
+a:300
+35:["$","nav",null,{"aria-label":"Bài khác","className":"mt-10 grid gap-3 border-t border-vien pt-6 sm:grid-cols-2","children":[["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b05/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["← ","Bài 5"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Ở trọ và sống chung phòng"}]]}],["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b07/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 text-right hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["Bài 7"," →"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Tự đi lại an toàn"}]]}]]}]
+36:["$","$L37",null,{"children":["$","$2e",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
+32:true
+a:C
+38:null
+31:0
+26:"$undefined"
+23:"$undefined"
+20:"$undefined"
+1c:"$undefined"
+19:"$undefined"
+9:"$undefined"
+30:"$undefined"
+29:"$undefined"

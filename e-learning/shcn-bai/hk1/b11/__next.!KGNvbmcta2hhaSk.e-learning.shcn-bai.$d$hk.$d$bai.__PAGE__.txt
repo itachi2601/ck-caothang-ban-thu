@@ -1,0 +1,165 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2socspr3d6l73.js"
+3:I[38423,["$2"],"NutGopYDai"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/_next/static/chunks/1il5pu_w0qbnn.js"
+7:I[22016,["$2","$6"],""]
+8:I[97617,["$2"],"NutGopY"]
+c:I[74471,["$2","$6"],"DaiSuKien"]
+d:I[9616,["$2","$6"],"SiteHeader"]
+2a:"ViewportBoundary"
+2b:I[97367,["$2"],"$2a"]
+2c:"MetadataBoundary"
+2d:I[97367,["$2"],"$2c"]
+2e:"$Sreact.suspense"
+2f:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2lcuay8ggjeo-.css","style"]
+:HL["/anh/logo-cao-thang.webp","image"]
+a:X
+1d:X
+1d:C
+27:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L28","p":"$@29","v":null,"s":"$a"}}]]
+24:[["children",{"s":{"n":"bai","t":"d","k":"b11","s":[]},"h":96,"d":{"r":"$L25","p":"$@26","v":"$1d","s":"$a"},"c":"$Q27"}]]
+21:[["children",{"s":{"n":"hk","t":"d","k":"hk1","s":[]},"h":96,"d":{"r":"$L22","p":"$@23","v":"$1d","s":"$a"},"c":"$Q24"}]]
+1e:[["children",{"s":"shcn-bai","h":96,"d":{"r":"$L1f","p":"$@20","v":"$1d","s":"$a"},"c":"$Q21"}]]
+1a:[["children",{"s":"e-learning","h":96,"d":{"r":"$L1b","p":"$@1c","v":"$1d","s":"$a"},"c":"$Q1e"}]]
+b:[["children",{"s":"(cong-khai)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/1il5pu_w0qbnn.js","async":true}]],[["$","$Lc",null,{}],["$","$Ld",null,{}],["$","main",null,{"id":"noi-dung","className":"flex-1","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]]}]}],["$","footer",null,{"className":"mt-auto bg-chinh-dam text-white","children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 grid gap-8 md:grid-cols-3","children":[["$","div",null,{"className":"space-y-3","children":[["$","$L7",null,{"href":"/","className":"flex items-center gap-3 min-w-0","aria-label":"Khoa Cơ khí – về trang chủ","children":[["$","img",null,{"src":"/anh/logo-cao-thang.webp","alt":"","width":32,"height":48,"className":"h-12 w-8 shrink-0"}],["$","span",null,{"className":"leading-tight min-w-0","children":[["$","span",null,{"className":"block truncate text-sm font-medium text-white/85","children":"Cao đẳng Kỹ thuật Cao Thắng"}],["$","span",null,{"className":"block text-xl font-bold text-white","children":"Khoa Cơ khí"}]]}]]}],["$","p",null,{"className":"text-white/80 text-sm leading-relaxed","children":["Khoa lâu đời nhất của ","Trường Cao đẳng Kỹ thuật Cao Thắng"," — cái nôi đào tạo kỹ thuật từ trường Cơ khí Á Châu năm ",1906,"."]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên hệ"}],["$","address",null,{"className":"not-italic text-sm text-white/85 space-y-1.5 leading-relaxed","children":[["$","p",null,{"children":["65 Huỳnh Thúc Kháng, Phường Sài Gòn, TP. Hồ Chí Minh",["$","br",null,{}],"Lầu 1, dãy nhà F"]}],["$","p",null,{"children":["Điện thoại:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"tel:02838212360","children":"028 3821 2360"}]," ","(máy lẻ ","26",")"]}],["$","p",null,{"children":["Email:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"mailto:cokhi@caothang.edu.vn","children":"cokhi@caothang.edu.vn"}]]}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên kết"}],["$","ul",null,{"className":"grid grid-cols-2 gap-y-2 text-sm text-white/85","children":[["$Le","$Lf","$L10","$L11","$L12","$L13","$L14"],"$L15","$L16","$L17"]}]]}]]}],"$L18"]}]]]}],"p":"$@19","v":null,"s":"$a"},"c":"$Q1a"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2lcuay8ggjeo-.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2socspr3d6l73.js","async":true}]],["$","html",null,{"lang":"vi","className":"h-full","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","div",null,{"className":"bg-canh-bao-nhat text-chu border-b border-vien","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-1.5 flex items-center justify-between gap-3 text-[15px] leading-snug","children":[["$","p",null,{"children":[["$","strong",null,{"children":"Bản thử nghiệm"}],["$","span",null,{"className":"hidden sm:inline","children":" — chưa phải trang chính thức của Khoa; một số trang cổng giảng viên, sinh viên còn dữ liệu mẫu (có ghi chú trên trang)."}],["$","span",null,{"className":"sm:hidden","children":" · chưa chính thức"}]]}],["$","$L3",null,{}]]}]}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]]}],["$","$L8",null,{}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1747a6"}]]}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tuần 168 giờ — Sinh hoạt chủ nhiệm · Khoa Cơ khí Cao Thắng"}],["$","meta","1",{"name":"description","content":"Sau bài này bạn sẽ lập được lịch tuần của mình, biết giờ &quot;biến mất&quot; ở đâu và đặt chỗ cho tự học, ngủ, vận động."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b11/"}],["$","meta","4",{"property":"og:title","content":"Tuần 168 giờ — Sinh hoạt chủ nhiệm"}],["$","meta","5",{"property":"og:description","content":"Sau bài này bạn sẽ lập được lịch tuần của mình, biết giờ &quot;biến mất&quot; ở đâu và đặt chỗ cho tự học, ngủ, vận động."}],["$","meta","6",{"property":"og:url","content":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b11/"}],["$","meta","7",{"property":"og:site_name","content":"Khoa Cơ khí Cao Thắng"}],["$","meta","8",{"property":"og:locale","content":"vi_VN"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Tuần 168 giờ — Sinh hoạt chủ nhiệm"}],["$","meta","12",{"name":"twitter:description","content":"Sau bài này bạn sẽ lập được lịch tuần của mình, biết giờ &quot;biến mất&quot; ở đâu và đặt chỗ cho tự học, ngủ, vận động."}],["$","link","13",{"rel":"icon","href":"/icon.png?icon.35-v-pwetpziq.png","sizes":"512x512","type":"image/png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0aoul1p36-z7h.png","sizes":"180x180","type":"image/png"}],["$","$L2f","15",{}]]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$a"}},"a":"$@31","u":"$@32","b":"MH-4teOXSww78xlBLfDiv"}
+33:I[79408,["$2","$6"],"DemLuotTruyCap"]
+e:["$","li","/gioi-thieu",{"children":["$","$L7",null,{"href":"/gioi-thieu","className":"hover:underline","children":"Giới thiệu"}]}]
+f:["$","li","/bo-mon",{"children":["$","$L7",null,{"href":"/bo-mon","className":"hover:underline","children":"Bộ môn"}]}]
+10:["$","li","/dao-tao",{"children":["$","$L7",null,{"href":"/dao-tao","className":"hover:underline","children":"Đào tạo"}]}]
+11:["$","li","/khcn",{"children":["$","$L7",null,{"href":"/khcn","className":"hover:underline","children":"Khoa học – công nghệ"}]}]
+12:["$","li","/tin-tuc",{"children":["$","$L7",null,{"href":"/tin-tuc","className":"hover:underline","children":"Tin tức"}]}]
+13:["$","li","/tuyen-dung",{"children":["$","$L7",null,{"href":"/tuyen-dung","className":"hover:underline","children":"Việc làm"}]}]
+14:["$","li","/lien-he",{"children":["$","$L7",null,{"href":"/lien-he","className":"hover:underline","children":"Liên hệ"}]}]
+15:["$","li",null,{"children":["$","$L7",null,{"href":"/phu-huynh","className":"hover:underline","children":"Dành cho phụ huynh"}]}]
+16:["$","li",null,{"children":["$","a",null,{"href":"https://caothang.edu.vn","className":"hover:underline","children":"Trang trường"}]}]
+17:["$","li",null,{"children":["$","a",null,{"href":"https://www.facebook.com/ckcaothang","className":"hover:underline","children":"Facebook khoa"}]}]
+18:["$","div",null,{"className":"border-t border-white/15 text-center text-sm text-white/70 py-4 px-4 space-y-2","children":[["$","$L33",null,{}],["$","p",null,{"children":["© ","Khoa Cơ khí"," – ","Trường Cao đẳng Kỹ thuật Cao Thắng"]}]]}]
+1b:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+1f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+22:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+25:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+34:Tfe8,<h2>Chuyện của Vy</h2>
+<p>Vy học Điện, tuần 25 tiết trên lớp, làm thêm 4 buổi tối. Vy luôn thấy &quot;không có thời gian&quot;: chưa ôn
+bài, chưa giặt đồ, chưa gọi về nhà. Một tối Vy thử cộng: học, làm thêm, đi lại, ngủ, ăn… chỉ hết
+khoảng 120 giờ. Một tuần có <strong>168 giờ</strong>. Vậy gần 45 giờ còn lại đã đi đâu?</p>
+<p>Phần lớn chúng ta không thiếu thời gian. Chúng ta <strong>không biết thời gian đi đâu</strong>.</p>
+<h2>3 điều cần nhớ</h2>
+<ol>
+<li><strong>Xếp việc lớn trước, việc vụn sau.</strong> Ghi vào lịch những việc cố định (học, làm thêm, ngủ) trước,
+rồi đến việc quan trọng mà không ai ép (tự học, vận động, gọi về nhà). Thời gian còn lại mới là
+giải trí tự do.</li>
+<li><strong>Việc không có giờ thì không xảy ra.</strong> &quot;Tuần này sẽ ôn bài&quot; không bao giờ thành. &quot;Thứ Ba 19h–20h ôn
+Vẽ kỹ thuật ở thư viện&quot; thì thành. Mỗi việc quan trọng phải có ngày, giờ, chỗ.</li>
+<li><strong>Chừa chỗ trống.</strong> Lịch kín 100% sẽ vỡ ngay khi có một việc bất ngờ. Để lại vài khoảng trống mỗi
+ngày — dùng cho trễ, mệt, việc phát sinh.</li>
+</ol>
+<h2>Làm ngay: đếm 168 giờ của tôi</h2>
+<div class="bang-cuon"><table>
+<thead>
+<tr>
+<th>Việc trong tuần</th>
+<th>Giờ/ngày × số ngày</th>
+<th>Tổng giờ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ngủ</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Học trên lớp</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Đi lại</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Ăn uống</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Vệ sinh cá nhân</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Làm thêm (nếu có)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Việc nhà (giặt, dọn, đi chợ, nấu)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tự học</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Vận động</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Cộng</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>168 − Cộng = giờ &quot;biến mất&quot;</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>Giờ &quot;biến mất&quot; thường là: lướt điện thoại, chờ đợi, &quot;nằm nghỉ chút&quot;. Không cần bỏ hết — chỉ cần lấy
+lại vài giờ cho việc quan trọng.</p>
+<p><strong>Gợi ý tối thiểu mỗi tuần cho SV năm nhất:</strong> ngủ khoảng 7–8 giờ/đêm · tự học ít nhất 1 giờ cho mỗi
+buổi lý thuyết khó · vận động tổng 150 phút · 2 cuộc gọi về nhà.</p>
+<h2>Việc tuần này</h2>
+<p>Lập lịch tuần (giấy, Google Calendar, hay ứng dụng lịch trên điện thoại). Theo lịch trong <strong>5 ngày</strong>,
+mỗi tối đánh dấu ✓ nếu làm được đúng ít nhất 2/3 việc trong ngày.</p>
+<blockquote>
+<p>Nếu 21h tối nào tôi mở điện thoại, thì tôi xem lịch ngày mai trước khi mở mạng xã hội.</p>
+</blockquote>
+<h2>Tự kiểm tra</h2>
+<ol>
+<li>Vì sao &quot;tuần này sẽ ôn bài&quot; thường không thành?</li>
+<li>Lịch của bạn kín từ 6h đến 23h, không có khoảng trống. Có vấn đề gì?</li>
+<li>Nên xếp gì vào lịch trước: giải trí, ngủ, hay tự học?</li>
+</ol>
+<details><summary>Đáp án</summary><ol>
+<li>Không có ngày, giờ, chỗ — nên luôn bị việc khác chen vào.</li>
+<li>Một việc phát sinh là cả lịch vỡ, dễ bỏ cuộc. Cần chừa khoảng trống.</li>
+<li>Ngủ và các việc cố định trước, rồi tự học, vận động; giải trí xếp vào phần còn lại.</li>
+</ol>
+</details><h2>Đọc thêm</h2>
+<p>Bài 3 (Tiền tháng đầu) — cùng trọng tâm &quot;Quản lý thời gian và tiền bạc&quot;. Các mục khác của Chủ đề 2:
+Facebook và các mạng xã hội · Những điều cần cảnh giác.</p>
+28:["$","$1","c",{"children":[["$","$2e",null,{"fallback":["$","p",null,{"className":"mx-auto max-w-6xl px-4 py-10 text-[15px] text-chu-phu","children":"Đang tải…"}],"children":["$","div",null,{"className":"flex-1","children":[["$","section",null,{"className":"nen-ban-ve text-white","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 md:py-14","children":[["$","nav",null,{"aria-label":"Đường dẫn","className":"text-sm text-white/80 mb-3","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5","children":[["$","li","/",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Trang chủ"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"E-learning"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning/shcn",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning/shcn","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Sinh hoạt chủ nhiệm"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}]]}]}],["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide text-orange-200 mb-2","children":"Sinh hoạt chủ nhiệm · HK1 · Bài 11"}],["$","h1",null,{"className":"text-3xl md:text-4xl font-bold leading-tight max-w-3xl","children":"Tuần 168 giờ"}],["$","p",null,{"className":"mt-3 text-white/85 text-lg max-w-2xl leading-relaxed","children":"Sau bài này bạn sẽ lập được lịch tuần của mình, biết giờ &quot;biến mất&quot; ở đâu và đặt chỗ cho tự học, ngủ, vận động."}]]}]}],["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-8 md:py-10","children":[["$","p",null,{"className":"mb-6 text-[15px] text-chu-phu","children":["Chủ đề 2: Kỹ năng sống",[" · Trọng tâm: ","Quản lý thời gian và tiền bạc"]]}],["$","article",null,{"className":"noi-dung","dangerouslySetInnerHTML":{"__html":"$34"}}],"$L35"]}]]}]}],null,"$L36"]}]
+37:I[97367,["$2"],"OutletBoundary"]
+a:300
+35:["$","nav",null,{"aria-label":"Bài khác","className":"mt-10 grid gap-3 border-t border-vien pt-6 sm:grid-cols-2","children":[["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b10/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["← ","Bài 10"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Nhớ nhà và cô đơn"}]]}],["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b12/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 text-right hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["Bài 12"," →"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Điện thoại và mạng xã hội"}]]}]]}]
+36:["$","$L37",null,{"children":["$","$2e",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
+32:true
+a:C
+38:null
+31:0
+26:"$undefined"
+23:"$undefined"
+20:"$undefined"
+1c:"$undefined"
+19:"$undefined"
+9:"$undefined"
+30:"$undefined"
+29:"$undefined"
