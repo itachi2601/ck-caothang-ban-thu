@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/2i8t3y8s40b_9.css","style"]
+:HL["/anh/logo-cao-thang.webp","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"hoi-thao-hoc-tieng-nhat-co-hoi-lam-viec-tai-cac-doanh-nghiep-nhat-ban","s":["chuyen-muc"]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"tin-tuc","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(cong-khai)","h":96,"c":"$Q2"}]]
+0:{"b":"NnOH5B0-6E_ir0kXMcm_u","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

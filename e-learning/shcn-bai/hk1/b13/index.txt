@@ -1,0 +1,134 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2socspr3d6l73.js"
+3:I[38423,["$2"],"NutGopYDai"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/_next/static/chunks/0ju7365ike6zi.js"
+7:I[22016,["$2","$6"],""]
+8:I[97617,["$2"],"NutGopY"]
+a:I[74471,["$2","$6"],"DaiSuKien"]
+b:I[9616,["$2","$6"],"SiteHeader"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"$Sreact.suspense"
+21:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/2i8t3y8s40b_9.css","style"]
+:HL["/anh/logo-cao-thang.webp","image"]
+11:X
+18:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L19","p":false,"v":null}}]]
+16:[["children",{"s":{"n":"bai","t":"d","k":"b13","s":[]},"h":512,"d":{"r":"$L17","p":false,"v":"$11"},"c":"$Q18"}]]
+14:[["children",{"s":{"n":"hk","t":"d","k":"hk1","s":[]},"h":512,"d":{"r":"$L15","p":false,"v":"$11"},"c":"$Q16"}]]
+12:[["children",{"s":"shcn-bai","h":512,"d":{"r":"$L13","p":false,"v":"$11"},"c":"$Q14"}]]
+f:[["children",{"s":"e-learning","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12"}]]
+9:[["children",{"s":"(cong-khai)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0ju7365ike6zi.js","async":true,"nonce":"$undefined"}]],[["$","$La",null,{}],["$","$Lb",null,{}],["$","main",null,{"id":"noi-dung","className":"flex-1","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"mt-auto bg-chinh-dam text-white","children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 grid gap-8 md:grid-cols-3","children":[["$","div",null,{"className":"space-y-3","children":[["$","$L7",null,{"href":"/","className":"flex items-center gap-3 min-w-0","aria-label":"Khoa Cơ khí – về trang chủ","children":[["$","img",null,{"src":"/anh/logo-cao-thang.webp","alt":"","width":32,"height":48,"className":"h-12 w-8 shrink-0"}],["$","span",null,{"className":"leading-tight min-w-0","children":[["$","span",null,{"className":"block truncate text-sm font-medium text-white/85","children":"Cao đẳng Kỹ thuật Cao Thắng"}],["$","span",null,{"className":"block text-xl font-bold text-white","children":"Khoa Cơ khí"}]]}]]}],["$","p",null,{"className":"text-white/80 text-sm leading-relaxed","children":["Khoa lâu đời nhất của ","Trường Cao đẳng Kỹ thuật Cao Thắng"," — cái nôi đào tạo kỹ thuật từ trường Cơ khí Á Châu năm ",1906,"."]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên hệ"}],["$","address",null,{"className":"not-italic text-sm text-white/85 space-y-1.5 leading-relaxed","children":[["$","p",null,{"children":["65 Huỳnh Thúc Kháng, Phường Sài Gòn, TP. Hồ Chí Minh",["$","br",null,{}],"Lầu 1, dãy nhà F"]}],["$","p",null,{"children":["Điện thoại:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"tel:02838212360","children":"028 3821 2360"}]," ","(máy lẻ ","26",")"]}],["$","p",null,{"children":["Email:"," ","$Lc"]}]]}]]}],"$Ld"]}],"$Le"]}]]]}],"p":false,"v":null},"c":"$Qf"}]]
+0:{"P":null,"c":["","e-learning","shcn-bai","hk1","b13",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2i8t3y8s40b_9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2socspr3d6l73.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"vi","className":"h-full","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","div",null,{"className":"bg-canh-bao-nhat text-chu border-b border-vien","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-1.5 flex items-center justify-between gap-3 text-[15px] leading-snug","children":[["$","p",null,{"children":[["$","strong",null,{"children":"Bản thử nghiệm"}],["$","span",null,{"className":"hidden sm:inline","children":" — chưa phải trang chính thức của Khoa; một số trang cổng giảng viên, sinh viên còn dữ liệu mẫu (có ghi chú trên trang)."}],["$","span",null,{"className":"sm:hidden","children":" · chưa chính thức"}]]}],["$","$L3",null,{}]]}]}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L8",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2i8t3y8s40b_9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"NnOH5B0-6E_ir0kXMcm_u"}
+22:I[79408,["$2","$6"],"DemLuotTruyCap"]
+24:I[97367,["$2"],"OutletBoundary"]
+c:["$","a",null,{"className":"underline underline-offset-2","href":"mailto:cokhi@caothang.edu.vn","children":"cokhi@caothang.edu.vn"}]
+d:["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên kết"}],["$","ul",null,{"className":"grid grid-cols-2 gap-y-2 text-sm text-white/85","children":[[["$","li","/gioi-thieu",{"children":["$","$L7",null,{"href":"/gioi-thieu","className":"hover:underline","children":"Giới thiệu"}]}],["$","li","/bo-mon",{"children":["$","$L7",null,{"href":"/bo-mon","className":"hover:underline","children":"Bộ môn"}]}],["$","li","/dao-tao",{"children":["$","$L7",null,{"href":"/dao-tao","className":"hover:underline","children":"Đào tạo"}]}],["$","li","/khcn",{"children":["$","$L7",null,{"href":"/khcn","className":"hover:underline","children":"Khoa học – công nghệ"}]}],["$","li","/tin-tuc",{"children":["$","$L7",null,{"href":"/tin-tuc","className":"hover:underline","children":"Tin tức"}]}],["$","li","/tuyen-dung",{"children":["$","$L7",null,{"href":"/tuyen-dung","className":"hover:underline","children":"Việc làm"}]}],["$","li","/lien-he",{"children":["$","$L7",null,{"href":"/lien-he","className":"hover:underline","children":"Liên hệ"}]}]],["$","li",null,{"children":["$","$L7",null,{"href":"/tien-ich","className":"hover:underline","children":"Tiện ích số"}]}],["$","li",null,{"children":["$","$L7",null,{"href":"/phu-huynh","className":"hover:underline","children":"Dành cho phụ huynh"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://caothang.edu.vn","className":"hover:underline","children":"Trang trường"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://www.facebook.com/ckcaothang","className":"hover:underline","children":"Facebook khoa"}]}]]}]]}]
+e:["$","div",null,{"className":"border-t border-white/15 text-center text-sm text-white/70 py-4 px-4 space-y-2","children":[["$","$L22",null,{}],["$","p",null,{"children":["© ","Khoa Cơ khí"," – ","Trường Cao đẳng Kỹ thuật Cao Thắng"]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+15:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+17:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+19:["$","$1","c",{"children":[["$","$1f",null,{"fallback":["$","p",null,{"className":"mx-auto max-w-6xl px-4 py-10 text-[15px] text-chu-phu","children":"Đang tải…"}],"children":"$L23"}],null,["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
+11:C
+26:T14db,<h2>Chuyện của Lan</h2>
+<p>Giữa mùa mưa, Lan sốt cao. Bạn cùng phòng đưa cho vỉ kháng sinh còn dư từ lần trước, bảo &quot;uống là
+hết&quot;. Lan uống 2 ngày, vẫn sốt, mệt lả, chảy máu chân răng. Lan không biết thẻ BHYT để đâu, cũng không
+biết bệnh viện nào gần. Ngày thứ ba, bạn cùng lớp chở Lan đi khám: sốt xuất huyết, phải theo dõi sát.</p>
+<p>Ốm ở xa nhà đáng sợ nhất không phải vì bệnh, mà vì <strong>không biết làm gì và không ai nhắc</strong>.</p>
+<h2>Chuyện có thật</h2>
+<p>Khoa, 19 tuổi, sinh viên năm nhất ở TP.HCM. Khoa sốt cao, tiêu chảy, nôn, bỏ ăn suốt hai ngày. Nghĩ &quot;chỉ sốt bình thường&quot;, Khoa tự mua thuốc uống, tự truyền nước ở nhà — và vẫn đi làm thêm.</p>
+<p>Rồi Khoa ngất và được đưa vào Bệnh viện Nhân dân Gia Định. Khoa bị sốt xuất huyết, siêu âm thấy đã xuất huyết trong ổ bụng. Nhờ được truyền dịch kịp, Khoa qua cơn nguy hiểm.</p>
+<p>Bác sĩ nói: người trẻ khoẻ mạnh vẫn có thể trở nặng nếu chủ quan, tự chữa, tự truyền dịch ở nhà. Hạ sốt chưa có nghĩa là đã khỏi.</p>
+<p><em>Kể lại tóm tắt theo VnExpress, 18/11/2024 — <a href="https://vnexpress.net/nhieu-thanh-nien-tro-nang-khi-mac-sot-xuat-huyet-4817478.html" target="_blank" rel="noopener">đọc bài gốc</a>. Báo chỉ ghi tên gọi.</em></p>
+<p><strong>Bạn nghĩ sao:</strong> Trong chuyện của Khoa, lúc nào là lúc đáng lẽ phải đi khám? Dấu hiệu nào lẽ ra phải làm Khoa dừng việc tự chữa?</p>
+<h2>3 điều cần nhớ</h2>
+<ol>
+<li><strong>Có tủ thuốc nhỏ trước khi ốm.</strong> Lúc sốt 39 độ lúc nửa đêm không phải lúc đi tìm nhà thuốc.
+Chuẩn bị sẵn từ bây giờ (danh sách bên dưới).</li>
+<li><strong>Không tự uống kháng sinh.</strong> Kháng sinh không trị cảm cúm do virus. Uống sai, uống thiếu ngày làm
+vi khuẩn kháng thuốc, lần sau bệnh thật thì thuốc không còn tác dụng. Kháng sinh chỉ dùng khi bác
+sĩ kê.</li>
+<li><strong>Biết dấu hiệu phải đi khám ngay.</strong> Sốt cao trên 2 ngày (nhất là mùa mưa — nghĩ đến sốt xuất
+huyết); đau bụng dữ dội; khó thở; lơ mơ, co giật; chảy máu bất thường; vết thương sâu, bẩn, gỉ
+sét. Có một dấu hiệu → đi khám, đừng chờ.</li>
+</ol>
+<h2>Làm ngay: tủ thuốc cơ bản và thẻ BHYT</h2>
+<div class="bang-cuon"><table>
+<thead>
+<tr>
+<th>Món</th>
+<th>Dùng khi</th>
+<th>Có chưa?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nhiệt kế</td>
+<td>Biết mình sốt bao nhiêu độ</td>
+<td></td>
+</tr>
+<tr>
+<td>Thuốc hạ sốt, giảm đau paracetamol</td>
+<td>Sốt, đau đầu (uống đúng liều trên hộp)</td>
+<td></td>
+</tr>
+<tr>
+<td>Oresol</td>
+<td>Tiêu chảy, nôn, mất nước</td>
+<td></td>
+</tr>
+<tr>
+<td>Nước muối sinh lý</td>
+<td>Rửa mắt, mũi, vết thương</td>
+<td></td>
+</tr>
+<tr>
+<td>Dung dịch sát khuẩn, bông, gạc, băng cá nhân</td>
+<td>Trầy xước, vết cắt nhỏ</td>
+<td></td>
+</tr>
+<tr>
+<td>Khẩu trang</td>
+<td>Khi ho, cảm — không lây bạn cùng phòng</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><strong>Thẻ BHYT của tôi:</strong></p>
+<ul>
+<li>Thẻ ở đâu? (thẻ giấy, ứng dụng của BHXH Việt Nam, hoặc tích hợp trên ứng dụng định danh điện tử)</li>
+<li>Nơi đăng ký khám chữa bệnh ban đầu ghi trên thẻ là ở đâu? Có gần nơi ở không?</li>
+<li>Thẻ còn hạn đến ngày nào?</li>
+</ul>
+<p>Không rõ: hỏi phòng Y tế trường hoặc GVCN. Mức hưởng, thủ tục đổi nơi khám ban đầu có thể thay đổi
+theo quy định hiện hành — hỏi chỗ chính thức, không nghe &quot;nghe nói&quot;.</p>
+<h2>Việc tuần này</h2>
+<p>Kiểm tra thẻ BHYT (còn hạn, nơi khám ban đầu). Lưu vào điện thoại địa chỉ <strong>cơ sở khám gần nơi ở nhất</strong>
+và đường đi tới đó.</p>
+<blockquote>
+<p>Nếu tôi sốt từ ngày thứ hai trở đi, thì tôi đi khám và nhắn GVCN, không tự uống kháng sinh.</p>
+</blockquote>
+<h2>Tự kiểm tra</h2>
+<ol>
+<li>Cảm, sổ mũi, hơi sốt nhẹ ngày đầu. Tự xử hay đi khám?</li>
+<li>Bạn cùng phòng cho vỉ kháng sinh còn dư. Có nên uống?</li>
+<li>Đau bụng dữ dội vùng bụng dưới bên phải, càng lúc càng đau. Làm gì?</li>
+</ol>
+<details><summary>Đáp án</summary><ol>
+<li>Tự xử được: nghỉ, uống nhiều nước, ăn cháo, paracetamol nếu sốt. Không đỡ sau 2–3 ngày hoặc nặng
+lên → đi khám.</li>
+<li>Không. Chỉ dùng kháng sinh khi bác sĩ kê cho đúng bệnh của mình.</li>
+<li>Đi khám ngay (cấp cứu, gọi <strong>115</strong> nếu không tự đi được) — có thể là bệnh cần mổ.</li>
+</ol>
+</details><h2>Cần giúp?</h2>
+<p>Ốm trong giờ học: phòng Y tế trường. Cấp cứu: <strong>115</strong>. Phải nghỉ học vì ốm: nhắn GVCN và giữ giấy
+khám để làm thủ tục với môn học, kì thi.</p>
+23:["$","div",null,{"className":"flex-1","children":[["$","section",null,{"className":"nen-ban-ve text-white","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 md:py-14","children":[["$","nav",null,{"aria-label":"Đường dẫn","className":"text-sm text-white/80 mb-3","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5","children":[["$","li","/",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Trang chủ"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"E-learning"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning/shcn",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning/shcn","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Sinh hoạt chủ nhiệm"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}]]}]}],["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide text-orange-200 mb-2","children":"Sinh hoạt chủ nhiệm · HK1 · Bài 13"}],["$","h1",null,{"className":"text-3xl md:text-4xl font-bold leading-tight max-w-3xl","children":"Khi bị ốm mà ở xa nhà"}],["$","p",null,{"className":"mt-3 text-white/85 text-lg max-w-2xl leading-relaxed","children":"Sau bài này bạn sẽ có tủ thuốc cơ bản, biết khi nào tự lo được và khi nào phải đi khám, và biết dùng thẻ BHYT của mình."}]]}]}],["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-8 md:py-10","children":[["$","p",null,{"className":"mb-6 text-[15px] text-chu-phu","children":["Chủ đề 2: Kỹ năng sống",[" · Trọng tâm: ","Tự chăm sóc khi ốm"]]}],["$","article",null,{"className":"noi-dung","dangerouslySetInnerHTML":{"__html":"$26"}}],"$L27"]}]]}]
+27:["$","nav",null,{"aria-label":"Bài khác","className":"mt-10 grid gap-3 border-t border-vien pt-6 sm:grid-cols-2","children":[["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b12/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["← ","Bài 12"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Điện thoại và mạng xã hội"}]]}],["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b14/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 text-right hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["Bài 14"," →"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Chuẩn bị thi học kì đầu"}]]}]]}]
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1747a6"}]]
+28:I[27201,["$2"],"IconMark"]
+20:[["$","title","0",{"children":"Khi bị ốm mà ở xa nhà — Sinh hoạt chủ nhiệm · Khoa Cơ khí Cao Thắng"}],["$","meta","1",{"name":"description","content":"Sau bài này bạn sẽ có tủ thuốc cơ bản, biết khi nào tự lo được và khi nào phải đi khám, và biết dùng thẻ BHYT của mình."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b13/"}],["$","meta","4",{"property":"og:title","content":"Khi bị ốm mà ở xa nhà — Sinh hoạt chủ nhiệm"}],["$","meta","5",{"property":"og:description","content":"Sau bài này bạn sẽ có tủ thuốc cơ bản, biết khi nào tự lo được và khi nào phải đi khám, và biết dùng thẻ BHYT của mình."}],["$","meta","6",{"property":"og:url","content":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b13/"}],["$","meta","7",{"property":"og:site_name","content":"Khoa Cơ khí Cao Thắng"}],["$","meta","8",{"property":"og:locale","content":"vi_VN"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Khi bị ốm mà ở xa nhà — Sinh hoạt chủ nhiệm"}],["$","meta","12",{"name":"twitter:description","content":"Sau bài này bạn sẽ có tủ thuốc cơ bản, biết khi nào tự lo được và khi nào phải đi khám, và biết dùng thẻ BHYT của mình."}],["$","link","13",{"rel":"icon","href":"/icon.png?icon.35-v-pwetpziq.png","sizes":"512x512","type":"image/png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0aoul1p36-z7h.png","sizes":"180x180","type":"image/png"}],["$","$L28","15",{}]]
+25:null

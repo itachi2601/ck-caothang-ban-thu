@@ -1,0 +1,141 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2socspr3d6l73.js"
+3:I[38423,["$2"],"NutGopYDai"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/_next/static/chunks/0ju7365ike6zi.js"
+7:I[22016,["$2","$6"],""]
+8:I[97617,["$2"],"NutGopY"]
+c:I[74471,["$2","$6"],"DaiSuKien"]
+d:I[9616,["$2","$6"],"SiteHeader"]
+2b:"ViewportBoundary"
+2c:I[97367,["$2"],"$2b"]
+2d:"MetadataBoundary"
+2e:I[97367,["$2"],"$2d"]
+2f:"$Sreact.suspense"
+30:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/2i8t3y8s40b_9.css","style"]
+:HL["/anh/logo-cao-thang.webp","image"]
+a:X
+1e:X
+1e:C
+28:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L29","p":"$@2a","v":null,"s":"$a"}}]]
+25:[["children",{"s":{"n":"bai","t":"d","k":"b14","s":[]},"h":96,"d":{"r":"$L26","p":"$@27","v":"$1e","s":"$a"},"c":"$Q28"}]]
+22:[["children",{"s":{"n":"hk","t":"d","k":"hk1","s":[]},"h":96,"d":{"r":"$L23","p":"$@24","v":"$1e","s":"$a"},"c":"$Q25"}]]
+1f:[["children",{"s":"shcn-bai","h":96,"d":{"r":"$L20","p":"$@21","v":"$1e","s":"$a"},"c":"$Q22"}]]
+1b:[["children",{"s":"e-learning","h":96,"d":{"r":"$L1c","p":"$@1d","v":"$1e","s":"$a"},"c":"$Q1f"}]]
+b:[["children",{"s":"(cong-khai)","h":96,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0ju7365ike6zi.js","async":true}]],[["$","$Lc",null,{}],["$","$Ld",null,{}],["$","main",null,{"id":"noi-dung","className":"flex-1","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]]}]}],["$","footer",null,{"className":"mt-auto bg-chinh-dam text-white","children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 grid gap-8 md:grid-cols-3","children":[["$","div",null,{"className":"space-y-3","children":[["$","$L7",null,{"href":"/","className":"flex items-center gap-3 min-w-0","aria-label":"Khoa Cơ khí – về trang chủ","children":[["$","img",null,{"src":"/anh/logo-cao-thang.webp","alt":"","width":32,"height":48,"className":"h-12 w-8 shrink-0"}],["$","span",null,{"className":"leading-tight min-w-0","children":[["$","span",null,{"className":"block truncate text-sm font-medium text-white/85","children":"Cao đẳng Kỹ thuật Cao Thắng"}],["$","span",null,{"className":"block text-xl font-bold text-white","children":"Khoa Cơ khí"}]]}]]}],["$","p",null,{"className":"text-white/80 text-sm leading-relaxed","children":["Khoa lâu đời nhất của ","Trường Cao đẳng Kỹ thuật Cao Thắng"," — cái nôi đào tạo kỹ thuật từ trường Cơ khí Á Châu năm ",1906,"."]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên hệ"}],["$","address",null,{"className":"not-italic text-sm text-white/85 space-y-1.5 leading-relaxed","children":[["$","p",null,{"children":["65 Huỳnh Thúc Kháng, Phường Sài Gòn, TP. Hồ Chí Minh",["$","br",null,{}],"Lầu 1, dãy nhà F"]}],["$","p",null,{"children":["Điện thoại:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"tel:02838212360","children":"028 3821 2360"}]," ","(máy lẻ ","26",")"]}],["$","p",null,{"children":["Email:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"mailto:cokhi@caothang.edu.vn","children":"cokhi@caothang.edu.vn"}]]}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên kết"}],["$","ul",null,{"className":"grid grid-cols-2 gap-y-2 text-sm text-white/85","children":[["$Le","$Lf","$L10","$L11","$L12","$L13","$L14"],"$L15","$L16","$L17","$L18"]}]]}]]}],"$L19"]}]]]}],"p":"$@1a","v":null,"s":"$a"},"c":"$Q1b"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2i8t3y8s40b_9.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2socspr3d6l73.js","async":true}]],["$","html",null,{"lang":"vi","className":"h-full","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","div",null,{"className":"bg-canh-bao-nhat text-chu border-b border-vien","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-1.5 flex items-center justify-between gap-3 text-[15px] leading-snug","children":[["$","p",null,{"children":[["$","strong",null,{"children":"Bản thử nghiệm"}],["$","span",null,{"className":"hidden sm:inline","children":" — chưa phải trang chính thức của Khoa; một số trang cổng giảng viên, sinh viên còn dữ liệu mẫu (có ghi chú trên trang)."}],["$","span",null,{"className":"sm:hidden","children":" · chưa chính thức"}]]}],["$","$L3",null,{}]]}]}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]]}],["$","$L8",null,{}]]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1747a6"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Chuẩn bị thi học kì đầu — Sinh hoạt chủ nhiệm · Khoa Cơ khí Cao Thắng"}],["$","meta","1",{"name":"description","content":"Sau bài này bạn sẽ lập được lịch ôn ngược từ ngày thi cho các môn của mình và biết những gì tuyệt đối không làm trong phòng thi."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b14/"}],["$","meta","4",{"property":"og:title","content":"Chuẩn bị thi học kì đầu — Sinh hoạt chủ nhiệm"}],["$","meta","5",{"property":"og:description","content":"Sau bài này bạn sẽ lập được lịch ôn ngược từ ngày thi cho các môn của mình và biết những gì tuyệt đối không làm trong phòng thi."}],["$","meta","6",{"property":"og:url","content":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b14/"}],["$","meta","7",{"property":"og:site_name","content":"Khoa Cơ khí Cao Thắng"}],["$","meta","8",{"property":"og:locale","content":"vi_VN"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Chuẩn bị thi học kì đầu — Sinh hoạt chủ nhiệm"}],["$","meta","12",{"name":"twitter:description","content":"Sau bài này bạn sẽ lập được lịch ôn ngược từ ngày thi cho các môn của mình và biết những gì tuyệt đối không làm trong phòng thi."}],["$","link","13",{"rel":"icon","href":"/icon.png?icon.35-v-pwetpziq.png","sizes":"512x512","type":"image/png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0aoul1p36-z7h.png","sizes":"180x180","type":"image/png"}],["$","$L30","15",{}]]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$a"}},"a":"$@32","u":"$@33","b":"NnOH5B0-6E_ir0kXMcm_u"}
+34:I[79408,["$2","$6"],"DemLuotTruyCap"]
+e:["$","li","/gioi-thieu",{"children":["$","$L7",null,{"href":"/gioi-thieu","className":"hover:underline","children":"Giới thiệu"}]}]
+f:["$","li","/bo-mon",{"children":["$","$L7",null,{"href":"/bo-mon","className":"hover:underline","children":"Bộ môn"}]}]
+10:["$","li","/dao-tao",{"children":["$","$L7",null,{"href":"/dao-tao","className":"hover:underline","children":"Đào tạo"}]}]
+11:["$","li","/khcn",{"children":["$","$L7",null,{"href":"/khcn","className":"hover:underline","children":"Khoa học – công nghệ"}]}]
+12:["$","li","/tin-tuc",{"children":["$","$L7",null,{"href":"/tin-tuc","className":"hover:underline","children":"Tin tức"}]}]
+13:["$","li","/tuyen-dung",{"children":["$","$L7",null,{"href":"/tuyen-dung","className":"hover:underline","children":"Việc làm"}]}]
+14:["$","li","/lien-he",{"children":["$","$L7",null,{"href":"/lien-he","className":"hover:underline","children":"Liên hệ"}]}]
+15:["$","li",null,{"children":["$","$L7",null,{"href":"/tien-ich","className":"hover:underline","children":"Tiện ích số"}]}]
+16:["$","li",null,{"children":["$","$L7",null,{"href":"/phu-huynh","className":"hover:underline","children":"Dành cho phụ huynh"}]}]
+17:["$","li",null,{"children":["$","a",null,{"href":"https://caothang.edu.vn","className":"hover:underline","children":"Trang trường"}]}]
+18:["$","li",null,{"children":["$","a",null,{"href":"https://www.facebook.com/ckcaothang","className":"hover:underline","children":"Facebook khoa"}]}]
+19:["$","div",null,{"className":"border-t border-white/15 text-center text-sm text-white/70 py-4 px-4 space-y-2","children":[["$","$L34",null,{}],["$","p",null,{"children":["© ","Khoa Cơ khí"," – ","Trường Cao đẳng Kỹ thuật Cao Thắng"]}]]}]
+1c:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+20:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+23:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+26:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+35:T1073,<h2>Chuyện của Khoa</h2>
+<p>Còn 3 ngày thi môn đầu tiên, Khoa mới mở vở. Đêm trước mỗi môn, Khoa thức đến 3 giờ sáng đọc đi đọc
+lại đề cương. Vào phòng thi đầu óc trống rỗng. Môn thứ ba, Khoa thấy bạn bên cạnh mang tài liệu thu
+nhỏ, định &quot;nhìn ké một câu&quot;. May mà Khoa dừng lại kịp.</p>
+<p>Ôn thi không thua vì lười. Thường thua vì <strong>bắt đầu muộn</strong> và <strong>ôn sai cách</strong>.</p>
+<h2>3 điều cần nhớ</h2>
+<ol>
+<li><strong>Lập lịch ngược từ ngày thi.</strong> Viết ngày thi từng môn, đếm ngược, chia mỗi môn ra nhiều buổi ôn
+ngắn rải trên nhiều ngày. Ôn 4 buổi × 1 giờ cách nhau vài ngày nhớ lâu hơn 1 buổi × 4 giờ đêm trước.</li>
+<li><strong>Tự kiểm tra thay vì đọc lại.</strong> Gấp vở, tự viết lại công thức, tự giải đề cũ, giảng lại cho bạn.
+Chỗ nào không tự nhớ ra được là chỗ cần ôn. Đọc đi đọc lại tạo cảm giác &quot;quen&quot; nhưng không nhớ.</li>
+<li><strong>Gian lận thì mất nhiều hơn được.</strong> Mang tài liệu, dùng điện thoại, nhìn bài, thi hộ đều bị xử lý
+theo quy chế thi — có thể bị đình chỉ, huỷ kết quả, ảnh hưởng nặng đến việc học tiếp. Mức xử lý cụ
+thể: đọc quy chế thi của trường.</li>
+</ol>
+<h2>Làm ngay: lịch ôn ngược của tôi</h2>
+<p><strong>Bước 1.</strong> Ghi các môn thi và ngày thi (xem lịch thi trên portal):</p>
+<div class="bang-cuon"><table>
+<thead>
+<tr>
+<th>Môn</th>
+<th>Ngày thi</th>
+<th>Hình thức (tự luận/ trắc nghiệm/ thực hành)</th>
+<th>Môn này tôi đang thấy: dễ / vừa / khó</th>
+</tr>
+</thead>
+<tbody><tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p><strong>Bước 2.</strong> Đếm ngược. Mỗi môn có ít nhất 3 buổi ôn (môn khó 4–5 buổi), mỗi buổi 45–90 phút. Buổi cuối
+của mỗi môn là <strong>tự làm một đề</strong>, không phải đọc.</p>
+<p><strong>Bước 3.</strong> Ngày trước mỗi môn: chỉ xem lại tờ tóm tắt, ngủ đủ, chuẩn bị đồ (thẻ SV, bút, máy tính bỏ
+túi được phép, thước).</p>
+<p><strong>Không làm:</strong> thức trắng đêm trước khi thi · mang điện thoại vào phòng thi khi quy định không cho ·
+mang tài liệu &quot;phòng hờ&quot; · nhận/ đưa bài cho người khác.</p>
+<h2>Việc tuần này</h2>
+<p>Lập lịch ôn của bạn và <strong>dán ở chỗ học</strong> (cạnh bàn, đầu giường) hoặc đặt làm hình nền điện thoại.</p>
+<blockquote>
+<p>Nếu đến giờ ôn trong lịch mà tôi đang lướt điện thoại, thì tôi đặt hẹn giờ 25 phút và bắt đầu ngay.</p>
+</blockquote>
+<h2>Tự kiểm tra</h2>
+<ol>
+<li>Cách nào nhớ lâu hơn: đọc lại vở 3 lần hay gấp vở tự viết lại các ý chính?</li>
+<li>Thi môn A ngày 12, môn B ngày 13. Có nên dồn ôn môn B vào tối 12?</li>
+<li>Bạn bên cạnh xin nhìn bài một câu. Bạn làm gì?</li>
+</ol>
+<details><summary>Đáp án</summary><ol>
+<li>Tự viết lại (tự kiểm tra) — buộc não nhớ ra, chỉ rõ chỗ còn hổng.</li>
+<li>Không. Môn B phải được ôn rải từ trước; tối 12 chỉ xem lại tóm tắt và ngủ.</li>
+<li>Từ chối, che bài. Đưa bài cho người khác cũng là vi phạm quy chế thi.</li>
+</ol>
+</details><h2>Cần giúp?</h2>
+<p>Không rõ lịch thi, phòng thi, điều kiện dự thi: phòng Đào tạo hoặc GVCN. Ốm đúng ngày thi: làm thủ tục
+hoãn thi theo quy chế (bài 2), báo GVCN ngay trong ngày.</p>
+<h2>Đọc thêm</h2>
+<p>Các mục khác của Chủ đề 5 (Học tập hiệu quả): Khái niệm về học tập · Các phương pháp học tập hiệu quả ·
+Các phần mềm hỗ trợ học tập.</p>
+29:["$","$1","c",{"children":[["$","$2f",null,{"fallback":["$","p",null,{"className":"mx-auto max-w-6xl px-4 py-10 text-[15px] text-chu-phu","children":"Đang tải…"}],"children":["$","div",null,{"className":"flex-1","children":[["$","section",null,{"className":"nen-ban-ve text-white","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 md:py-14","children":[["$","nav",null,{"aria-label":"Đường dẫn","className":"text-sm text-white/80 mb-3","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5","children":[["$","li","/",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Trang chủ"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"E-learning"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning/shcn",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning/shcn","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Sinh hoạt chủ nhiệm"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}]]}]}],["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide text-orange-200 mb-2","children":"Sinh hoạt chủ nhiệm · HK1 · Bài 14"}],["$","h1",null,{"className":"text-3xl md:text-4xl font-bold leading-tight max-w-3xl","children":"Chuẩn bị thi học kì đầu"}],["$","p",null,{"className":"mt-3 text-white/85 text-lg max-w-2xl leading-relaxed","children":"Sau bài này bạn sẽ lập được lịch ôn ngược từ ngày thi cho các môn của mình và biết những gì tuyệt đối không làm trong phòng thi."}]]}]}],["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-8 md:py-10","children":[["$","p",null,{"className":"mb-6 text-[15px] text-chu-phu","children":["Chủ đề 5: Học tập hiệu quả",[" · Trọng tâm: ","Chuẩn bị tốt cho các kỳ thi"]]}],["$","article",null,{"className":"noi-dung","dangerouslySetInnerHTML":{"__html":"$35"}}],"$L36"]}]]}]}],null,"$L37"]}]
+38:I[97367,["$2"],"OutletBoundary"]
+a:300
+36:["$","nav",null,{"aria-label":"Bài khác","className":"mt-10 grid gap-3 border-t border-vien pt-6 sm:grid-cols-2","children":[["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b13/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["← ","Bài 13"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Khi bị ốm mà ở xa nhà"}]]}],["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b15/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 text-right hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["Tổng kết"," →"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Tổng kết HK1: mình đã đi được bao xa"}]]}]]}]
+37:["$","$L38",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@39"}]}]
+33:true
+a:C
+39:null
+32:0
+27:"$undefined"
+24:"$undefined"
+21:"$undefined"
+1d:"$undefined"
+1a:"$undefined"
+9:"$undefined"
+31:"$undefined"
+2a:"$undefined"

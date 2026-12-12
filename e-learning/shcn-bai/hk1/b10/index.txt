@@ -1,0 +1,119 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2socspr3d6l73.js"
+3:I[38423,["$2"],"NutGopYDai"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/_next/static/chunks/0ju7365ike6zi.js"
+7:I[22016,["$2","$6"],""]
+8:I[97617,["$2"],"NutGopY"]
+a:I[74471,["$2","$6"],"DaiSuKien"]
+b:I[9616,["$2","$6"],"SiteHeader"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"$Sreact.suspense"
+21:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/2i8t3y8s40b_9.css","style"]
+:HL["/anh/logo-cao-thang.webp","image"]
+11:X
+18:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L19","p":false,"v":null}}]]
+16:[["children",{"s":{"n":"bai","t":"d","k":"b10","s":[]},"h":512,"d":{"r":"$L17","p":false,"v":"$11"},"c":"$Q18"}]]
+14:[["children",{"s":{"n":"hk","t":"d","k":"hk1","s":[]},"h":512,"d":{"r":"$L15","p":false,"v":"$11"},"c":"$Q16"}]]
+12:[["children",{"s":"shcn-bai","h":512,"d":{"r":"$L13","p":false,"v":"$11"},"c":"$Q14"}]]
+f:[["children",{"s":"e-learning","h":512,"d":{"r":"$L10","p":false,"v":"$11"},"c":"$Q12"}]]
+9:[["children",{"s":"(cong-khai)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/0ju7365ike6zi.js","async":true,"nonce":"$undefined"}]],[["$","$La",null,{}],["$","$Lb",null,{}],["$","main",null,{"id":"noi-dung","className":"flex-1","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"mt-auto bg-chinh-dam text-white","children":[["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 grid gap-8 md:grid-cols-3","children":[["$","div",null,{"className":"space-y-3","children":[["$","$L7",null,{"href":"/","className":"flex items-center gap-3 min-w-0","aria-label":"Khoa Cơ khí – về trang chủ","children":[["$","img",null,{"src":"/anh/logo-cao-thang.webp","alt":"","width":32,"height":48,"className":"h-12 w-8 shrink-0"}],["$","span",null,{"className":"leading-tight min-w-0","children":[["$","span",null,{"className":"block truncate text-sm font-medium text-white/85","children":"Cao đẳng Kỹ thuật Cao Thắng"}],["$","span",null,{"className":"block text-xl font-bold text-white","children":"Khoa Cơ khí"}]]}]]}],["$","p",null,{"className":"text-white/80 text-sm leading-relaxed","children":["Khoa lâu đời nhất của ","Trường Cao đẳng Kỹ thuật Cao Thắng"," — cái nôi đào tạo kỹ thuật từ trường Cơ khí Á Châu năm ",1906,"."]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên hệ"}],["$","address",null,{"className":"not-italic text-sm text-white/85 space-y-1.5 leading-relaxed","children":[["$","p",null,{"children":["65 Huỳnh Thúc Kháng, Phường Sài Gòn, TP. Hồ Chí Minh",["$","br",null,{}],"Lầu 1, dãy nhà F"]}],["$","p",null,{"children":["Điện thoại:"," ",["$","a",null,{"className":"underline underline-offset-2","href":"tel:02838212360","children":"028 3821 2360"}]," ","(máy lẻ ","26",")"]}],["$","p",null,{"children":["Email:"," ","$Lc"]}]]}]]}],"$Ld"]}],"$Le"]}]]]}],"p":false,"v":null},"c":"$Qf"}]]
+0:{"P":null,"c":["","e-learning","shcn-bai","hk1","b10",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2i8t3y8s40b_9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2socspr3d6l73.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"vi","className":"h-full","children":["$","body",null,{"className":"min-h-full flex flex-col","children":[["$","div",null,{"className":"bg-canh-bao-nhat text-chu border-b border-vien","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-1.5 flex items-center justify-between gap-3 text-[15px] leading-snug","children":[["$","p",null,{"children":[["$","strong",null,{"children":"Bản thử nghiệm"}],["$","span",null,{"className":"hidden sm:inline","children":" — chưa phải trang chính thức của Khoa; một số trang cổng giảng viên, sinh viên còn dữ liệu mẫu (có ghi chú trên trang)."}],["$","span",null,{"className":"sm:hidden","children":" · chưa chính thức"}]]}],["$","$L3",null,{}]]}]}],["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"noi-dung","className":"flex-1 grid place-items-center px-4 py-20 text-center","children":["$","div",null,{"children":[["$","p",null,{"className":"text-6xl font-bold text-chinh-dam","children":"404"}],["$","h1",null,{"className":"mt-2 text-2xl font-bold","children":"Không tìm thấy trang"}],["$","p",null,{"className":"mt-2 text-chu-phu","children":"Trang có thể đã chuyển chỗ khi khoa đổi sang website mới."}],["$","$L7",null,{"href":"/","className":"mt-6 inline-block rounded-lg bg-chinh px-5 py-3 font-semibold text-white","children":"Về trang chủ khoa"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L8",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":"$L1c"}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2i8t3y8s40b_9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"NnOH5B0-6E_ir0kXMcm_u"}
+22:I[79408,["$2","$6"],"DemLuotTruyCap"]
+24:I[97367,["$2"],"OutletBoundary"]
+c:["$","a",null,{"className":"underline underline-offset-2","href":"mailto:cokhi@caothang.edu.vn","children":"cokhi@caothang.edu.vn"}]
+d:["$","div",null,{"children":[["$","h2",null,{"className":"font-semibold mb-3","children":"Liên kết"}],["$","ul",null,{"className":"grid grid-cols-2 gap-y-2 text-sm text-white/85","children":[[["$","li","/gioi-thieu",{"children":["$","$L7",null,{"href":"/gioi-thieu","className":"hover:underline","children":"Giới thiệu"}]}],["$","li","/bo-mon",{"children":["$","$L7",null,{"href":"/bo-mon","className":"hover:underline","children":"Bộ môn"}]}],["$","li","/dao-tao",{"children":["$","$L7",null,{"href":"/dao-tao","className":"hover:underline","children":"Đào tạo"}]}],["$","li","/khcn",{"children":["$","$L7",null,{"href":"/khcn","className":"hover:underline","children":"Khoa học – công nghệ"}]}],["$","li","/tin-tuc",{"children":["$","$L7",null,{"href":"/tin-tuc","className":"hover:underline","children":"Tin tức"}]}],["$","li","/tuyen-dung",{"children":["$","$L7",null,{"href":"/tuyen-dung","className":"hover:underline","children":"Việc làm"}]}],["$","li","/lien-he",{"children":["$","$L7",null,{"href":"/lien-he","className":"hover:underline","children":"Liên hệ"}]}]],["$","li",null,{"children":["$","$L7",null,{"href":"/tien-ich","className":"hover:underline","children":"Tiện ích số"}]}],["$","li",null,{"children":["$","$L7",null,{"href":"/phu-huynh","className":"hover:underline","children":"Dành cho phụ huynh"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://caothang.edu.vn","className":"hover:underline","children":"Trang trường"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://www.facebook.com/ckcaothang","className":"hover:underline","children":"Facebook khoa"}]}]]}]]}]
+e:["$","div",null,{"className":"border-t border-white/15 text-center text-sm text-white/70 py-4 px-4 space-y-2","children":[["$","$L22",null,{}],["$","p",null,{"children":["© ","Khoa Cơ khí"," – ","Trường Cao đẳng Kỹ thuật Cao Thắng"]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+15:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+17:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+19:["$","$1","c",{"children":[["$","$1f",null,{"fallback":["$","p",null,{"className":"mx-auto max-w-6xl px-4 py-10 text-[15px] text-chu-phu","children":"Đang tải…"}],"children":"$L23"}],null,["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
+11:C
+26:T1595,<h2>Chuyện của Minh</h2>
+<p>Tuần thứ 6 ở thành phố. Ngày đầu háo hức, giờ Minh thấy trống. Bạn cùng phòng hay về quê cuối tuần.
+Tối Chủ nhật Minh ăn mì một mình, nghe tiếng xe ngoài hẻm, nhớ mâm cơm ở nhà. Gọi về thì nói &quot;con ổn&quot;
+vì không muốn mẹ lo. Minh nghĩ chỉ mình mình như vậy, các bạn khác đều vui.</p>
+<p>Trong lớp có rất nhiều &quot;Minh&quot;. Chỉ là <strong>ai cũng nghĩ người khác ổn hơn mình</strong>.</p>
+<h2>Chuyện có thật</h2>
+<p>Thọ, quê Bến Tre, sinh viên Sư phạm Kỹ thuật TP.HCM. Trước khi nhập học, Thọ chưa từng xa nhà quá một tuần. Dù ở cùng anh chị họ, Thọ vẫn mất hơn một tháng mới quen.</p>
+<p>Thọ không ngồi chờ hết buồn. Thọ chủ động bắt chuyện, rủ bạn đi chơi, chia sẻ với bạn những lúc nhớ nhà, và lấy việc học làm động lực.</p>
+<p>Anh Kha, quê Quảng Nam, nhớ lại năm nhất của mình: nhìn phố xá xa lạ là muốn khóc. Anh đăng ký vào Đoàn – Hội ngay từ đầu để có bạn, rồi đi làm thêm. Khi ngày đã kín việc, anh không còn thời gian ngồi nhớ nhà rồi khóc nữa.</p>
+<p><em>Kể lại tóm tắt theo Thanh Niên, 24/02/2022 — <a href="https://thanhnien.vn/tan-sinh-vien-nho-nha-den-phat-khoc-lam-sao-de-che-ngu-1851432650.htm" target="_blank" rel="noopener">đọc bài gốc</a>.</em></p>
+<p><strong>Bạn nghĩ sao:</strong> Thọ mất hơn một tháng mới quen. Bạn đang ở tuần thứ mấy — và việc nhỏ nào giúp bạn có thêm một người để nói chuyện?</p>
+<h2>3 điều cần nhớ</h2>
+<ol>
+<li><strong>Nhớ nhà là phản ứng bình thường, thường giảm dần.</strong> Đó là dấu hiệu bạn gắn bó với gia đình, không
+phải yếu đuối. Phần lớn sinh viên thấy rõ nhất trong vài tháng đầu, rồi nhẹ dần khi có nhịp sống
+và bạn bè mới.</li>
+<li><strong>Giữ liên lạc, nhưng nói thật nhiều hơn.</strong> Gọi về nhà đều đặn, có lịch (ví dụ tối thứ Tư và Chủ
+nhật). Kể cả chuyện nhỏ vui và chuyện nhỏ buồn — bố mẹ yên tâm hơn khi nghe chuyện thật, không phải
+câu &quot;con ổn&quot;.</li>
+<li><strong>Tìm một chỗ thuộc về ở đây.</strong> Cảm giác thuộc về đến từ việc lặp lại với cùng một nhóm người: một
+câu lạc bộ, một đội bóng, nhóm học cố định, nhóm Đoàn tình nguyện. Chọn một chỗ, đến đều 4 tuần.</li>
+</ol>
+<h2>Làm ngay: kế hoạch &quot;đỡ trống&quot; của tôi</h2>
+<div class="bang-cuon"><table>
+<thead>
+<tr>
+<th>Việc</th>
+<th>Cụ thể của tôi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lịch gọi về nhà (ngày, giờ)</td>
+<td>Ví dụ: tối thứ Tư và Chủ nhật, 20h</td>
+</tr>
+<tr>
+<td>1 nhóm/ hoạt động sẽ thử ở trường</td>
+<td>Ví dụ: CLB bóng đá khoa, đội tình nguyện</td>
+</tr>
+<tr>
+<td>1 bạn sẽ rủ đi ăn/ học chung tuần này</td>
+<td></td>
+</tr>
+<tr>
+<td>Việc làm khi tối Chủ nhật thấy trống</td>
+<td>Ví dụ: nấu một món ở nhà hay nấu, đi bộ, gọi bạn</td>
+</tr>
+<tr>
+<td>1 người sẽ tìm khi thấy quá buồn</td>
+<td>Ví dụ: GVCN, bạn thân, anh chị khoá trên</td>
+</tr>
+</tbody></table></div>
+<p><strong>Dấu hiệu nên tìm người giúp, không tự chịu:</strong> buồn gần như mọi ngày suốt hơn 2 tuần; mất ngủ hoặc
+ngủ li bì; bỏ ăn; không muốn đi học, không muốn gặp ai; có ý nghĩ làm hại bản thân.</p>
+<h2>Việc tuần này</h2>
+<p>Gọi về nhà, hỏi bố mẹ (hoặc ông bà, anh chị, người thân bạn gần nhất) <strong>một điều chưa từng hỏi</strong>. Ví
+dụ: &quot;Hồi bằng tuổi con, bố/mẹ làm gì?&quot;, &quot;Lần đầu xa nhà, bố/mẹ thấy sao?&quot;, &quot;Món này mẹ nấu thế nào?&quot;</p>
+<blockquote>
+<p>Nếu tối Chủ nhật tôi thấy trống, thì tôi gọi về nhà hoặc rủ một bạn đi ăn, không nằm một mình lướt điện thoại.</p>
+</blockquote>
+<h2>Tự kiểm tra</h2>
+<ol>
+<li>Nhớ nhà nhiều có phải là yếu đuối, không hợp sống xa nhà?</li>
+<li>Vì sao nên đến một câu lạc bộ đều 4 tuần thay vì thử mỗi tuần một chỗ?</li>
+<li>Bạn cùng phòng nói &quot;chẳng muốn làm gì, chỉ muốn ngủ&quot; đã 3 tuần. Bạn làm gì?</li>
+</ol>
+<details><summary>Đáp án</summary><ol>
+<li>Không. Đó là phản ứng bình thường, thường giảm dần.</li>
+<li>Cảm giác thuộc về đến từ gặp lại cùng một nhóm người nhiều lần.</li>
+<li>Hỏi han, rủ đi ăn, nghe bạn nói; khuyên bạn gặp GVCN hoặc phòng tư vấn/ y tế. Nếu bạn nói đến chuyện
+làm hại bản thân — báo ngay GVCN hoặc người lớn tin cậy, không giữ bí mật.</li>
+</ol>
+</details><h2>Cần giúp?</h2>
+<p>Buồn kéo dài, mất ngủ, không muốn làm gì: nhắn riêng GVCN hoặc đến phòng Y tế trường. Có ý nghĩ làm
+hại bản thân hoặc thấy bạn có nguy hiểm tức thời: gọi <strong>115</strong> hoặc đến bệnh viện gần nhất ngay.</p>
+<h2>Đọc thêm</h2>
+<p>Các mục khác của Chủ đề 2: Facebook và các mạng xã hội.</p>
+23:["$","div",null,{"className":"flex-1","children":[["$","section",null,{"className":"nen-ban-ve text-white","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 md:py-14","children":[["$","nav",null,{"aria-label":"Đường dẫn","className":"text-sm text-white/80 mb-3","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-1.5","children":[["$","li","/",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Trang chủ"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"E-learning"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}],["$","li","/e-learning/shcn",{"className":"flex items-center gap-1.5","children":[["$","$L7",null,{"href":"/e-learning/shcn","className":"inline-flex min-h-11 items-center hover:underline underline-offset-2","children":"Sinh hoạt chủ nhiệm"}],["$","span",null,{"aria-hidden":true,"children":"/"}]]}]]}]}],["$","p",null,{"className":"text-sm font-semibold uppercase tracking-wide text-orange-200 mb-2","children":"Sinh hoạt chủ nhiệm · HK1 · Bài 10"}],["$","h1",null,{"className":"text-3xl md:text-4xl font-bold leading-tight max-w-3xl","children":"Nhớ nhà và cô đơn"}],["$","p",null,{"className":"mt-3 text-white/85 text-lg max-w-2xl leading-relaxed","children":"Sau bài này bạn sẽ hiểu nhớ nhà là bình thường và có 3 việc cụ thể để thấy mình thuộc về nơi mới."}]]}]}],["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-8 md:py-10","children":[["$","p",null,{"className":"mb-6 text-[15px] text-chu-phu","children":["Chủ đề 2: Kỹ năng sống",[" · Trọng tâm: ","Biết yêu thương"]]}],["$","article",null,{"className":"noi-dung","dangerouslySetInnerHTML":{"__html":"$26"}}],"$L27"]}]]}]
+27:["$","nav",null,{"aria-label":"Bài khác","className":"mt-10 grid gap-3 border-t border-vien pt-6 sm:grid-cols-2","children":[["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b09/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["← ","Bài 9"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Ngủ và nhịp ngày"}]]}],["$","$L7",null,{"href":"/e-learning/shcn-bai/hk1/b11/","className":"flex min-h-11 flex-col rounded-lg border border-vien px-4 py-3 text-right hover:border-chinh","children":[["$","span",null,{"className":"text-[15px] text-chu-phu","children":["Bài 11"," →"]}],["$","span",null,{"className":"font-semibold text-chinh","children":"Tuần 168 giờ"}]]}]]}]
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1747a6"}]]
+28:I[27201,["$2"],"IconMark"]
+20:[["$","title","0",{"children":"Nhớ nhà và cô đơn — Sinh hoạt chủ nhiệm · Khoa Cơ khí Cao Thắng"}],["$","meta","1",{"name":"description","content":"Sau bài này bạn sẽ hiểu nhớ nhà là bình thường và có 3 việc cụ thể để thấy mình thuộc về nơi mới."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b10/"}],["$","meta","4",{"property":"og:title","content":"Nhớ nhà và cô đơn — Sinh hoạt chủ nhiệm"}],["$","meta","5",{"property":"og:description","content":"Sau bài này bạn sẽ hiểu nhớ nhà là bình thường và có 3 việc cụ thể để thấy mình thuộc về nơi mới."}],["$","meta","6",{"property":"og:url","content":"https://ck.caothang.edu.vn/e-learning/shcn-bai/hk1/b10/"}],["$","meta","7",{"property":"og:site_name","content":"Khoa Cơ khí Cao Thắng"}],["$","meta","8",{"property":"og:locale","content":"vi_VN"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary"}],["$","meta","11",{"name":"twitter:title","content":"Nhớ nhà và cô đơn — Sinh hoạt chủ nhiệm"}],["$","meta","12",{"name":"twitter:description","content":"Sau bài này bạn sẽ hiểu nhớ nhà là bình thường và có 3 việc cụ thể để thấy mình thuộc về nơi mới."}],["$","link","13",{"rel":"icon","href":"/icon.png?icon.35-v-pwetpziq.png","sizes":"512x512","type":"image/png"}],["$","link","14",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0aoul1p36-z7h.png","sizes":"180x180","type":"image/png"}],["$","$L28","15",{}]]
+25:null
